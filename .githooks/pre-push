@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_DIR="$(git rev-parse --show-toplevel)"
+bash "$APP_DIR/deploy/check-origin.sh"
+case "${2:-}" in
+  https://github.com/niana3584/hkws-coursework-clean.git|git@github.com:niana3584/hkws-coursework-clean.git|ssh://git@github.com/niana3584/hkws-coursework-clean.git) ;;
+  *) echo "已阻止向作业仓库以外的地址推送。" >&2; exit 1 ;;
+esac

@@ -1,0 +1,2751 @@
+[
+  {
+    "id": "ds-2205zj-feab827f22",
+    "category": "service",
+    "model": "DS-2205ZJ",
+    "name": "金属壁装支架",
+    "specs": "压铸纯铝合金材质,表面做喷塑处理支架带出线孔,安装更加美观摄像机安装座表面有海绵垫,保证和摄像机底座结合更紧密摄像机安装座可旋转,方便摄像机角度调整",
+    "unit": "个",
+    "wholesalePrice": 80,
+    "keywords": [
+      "DS-2205ZJ",
+      "金属壁装支架",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2205zj-feab827f22.jpg"
+  },
+  {
+    "id": "ds-tmg03a-e-41cf4a1b4d",
+    "category": "barrier",
+    "model": "DS-TMG03A-E(防砸无电源)",
+    "name": "经济款雷达",
+    "specs": "采用79GHz MMIC技术,分辨率更高,检测更稳定; 雷达检测距离可调,检测宽度可调,操作方便,通用性强;无需学习背景,适应更多复杂现场环境; 提供RS485串口或蓝牙通讯功能,手机APP,可对雷达进行在线调试、固件升级,操作更方便;安装与维护方便,所需人力少,工时短。采用先进的信号处理技术,可稳定检测到行人和车辆,有效防止“砸车、砸人”事故的发生。 采用LED灯指示雷达工作状态,状态更直观。自动记录雷达的配置参数,断电重启后可恢复至之前的工作状态; 环境适应性强,检测性能不受电磁干扰、光照、灰尘、雨雪等外界环境影响。",
+    "unit": "台",
+    "wholesalePrice": 1825,
+    "keywords": [
+      "DS-TMG03A-E(防砸无电源)",
+      "经济款雷达",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-radar",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg03a-e-41cf4a1b4d.jpg"
+  },
+  {
+    "id": "ds-tmc3a3-es-led-3106-f3982b8e3d",
+    "category": "barrier",
+    "model": "DS-TMC3A3-ES(LED)/3106",
+    "name": "TMC3A3-ES(LED)",
+    "specs": "高清晰:300万像素高清摄像机,最大分辨率可达2304 × 1296,帧率高达25 fps;集成度高:集摄像机、显示屏(LED/LCD/无屏可选)、补光灯、镜头、喇叭功放于一体,有效节省施工布线成本;显示屏: 支持LCD/LED或者无屏款;内置高亮LED灯,白光/红外二合一,智能环保补光技术,满足不同场景需求;支持电动变焦镜头,便于调试; 支持镜头角度上下左右调节,上下调节水平夹角范围:7°~23°,左右调节角度为单边6°;识别车牌种类多:支持识别符合GA 36《中华人民共和国机动车号牌》标准的车牌类型;支持中国香港,中国澳门和中国大陆车牌牌识;支持车型识别,车标识别,车身颜色识别,子品牌检测;授权名单控制:支持授权名单的导入及对比,可直接联动道闸开闸,支持脱机运行;支持智能化视频检测抓拍,实现机动车精准抓拍识别,准确率99.9%以上;支持跟车不落杆,实现快速通行;机箱表面采用抗紫外线静电喷塑工艺,不起皮,不褪色,防尘防水等级符合室外设备IP54级别要求;一体化结构设计,布线简单,调试方便;支持玻璃加热功能;",
+    "unit": "台",
+    "wholesalePrice": 1850,
+    "keywords": [
+      "DS-TMC3A3-ES(LED)/3106",
+      "TMC3A3-ES(LED)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmc3a3-es-led-3106-f3982b8e3d.jpg"
+  },
+  {
+    "id": "ds-tpe3a0-ce-128g-8bbe657969",
+    "category": "barrier",
+    "model": "DS-TPE3A0-CE(128G)",
+    "name": "经济款、嵌入式终端",
+    "specs": "【4车道】【3机级联】【远程访问】【手机调试】嵌入式平台:ARM Cortex A7 双核嵌入式处理器,高效稳定。BS/CS双架构。稳定性高:嵌入式系统,能保证7*24h不间断稳定运行视频录像:支持录像存储,支持出入车辆录像片段记录,保存完整数据链移动调试:支持手机调试,现场手机端扫码调试远程访问:支持通过互联网远程访问,方便远程处理问题,调试设备主动运维:支持主动运维系统,能够探测到终端下设备异常,并推动到云平台多场景:支持非机动车出入口、单行通道、AB闸、防倒车逃费VGA显示控制:支持VGA显示,标准鼠标键盘输入控制,即插即用,方便快捷,节省成本便捷的网页访问:支持网页访问,简单易用;支持多用户、多权限控制,支持嵌入式加密认证机制,确保网络上安全使用标准对接协议:标准的SDK协议,支持对接云平台,对外扩展性强;支持跨公网对接,支持HTTP对接等多种模式安全备份机制:支持4G网络备份,支持1对1备份机制,遇故障快速恢复,全力保障数据安全可选配增加4G网络",
+    "unit": "台",
+    "wholesalePrice": 1875,
+    "keywords": [
+      "DS-TPE3A0-CE(128G)",
+      "经济款、嵌入式终端",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tpe3a0-ce-128g-8bbe657969.jpg"
+  },
+  {
+    "id": "ds-tmc3a0-e1-ds-tmc3a0-e1-4mm-0a03673a62",
+    "category": "barrier",
+    "model": "DS-TMC3A0-E1 DS-TMC3A0-E1(4mm)",
+    "name": "DS-TMC3A0-E1",
+    "specs": "集成度高:集摄像机、护罩、LED补光灯、镜头、电源适配器,LED显示屏,语音播报于一体,有效节省施工布线成本;接口丰富:丰富的控制接口,可直接控制道闸开或关,支持外接报警设备、LED显示屏、音频输入输出等;识别车牌种类多:能够识别民用车牌(除5小车辆),新能源车牌,警用车牌,2012式武警车牌等;授权名单的导入及对比,可直接联动道闸开闸,支持脱机运行;多种触发模式:支持线圈触发、视频触发等多种触发模式;捕获率高,纯视频识别,纯视频抓拍时可捕获无车牌,捕获率99.5%以上;防跟车模式:对于连续过车的场景,可实现跟车不落杆,有效解决拥堵问题;",
+    "unit": "台",
+    "wholesalePrice": 1900,
+    "keywords": [
+      "DS-TMC3A0-E1 DS-TMC3A0-E1(4mm)",
+      "DS-TMC3A0-E1",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmc3a0-e1-ds-tmc3a0-e1-4mm-0a03673a62.jpg"
+  },
+  {
+    "id": "ds-7832n-r2-d-36cf731de2",
+    "category": "cctv",
+    "model": "DS-7832N-R2(D)",
+    "name": "R高性能2盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP标准的众多主流厂商网络摄像机;支持接入H.265、Smart265、H.264、Smart264视频编码码流;解码性能强劲,最大支持12路1080P解码(开启SVC增强模式后,可提升至16路1080P解码);支持800万像素高清网络视频的预览、存储与回放;支持HDMI与VGA输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出;自带2个SATA接口,最大支持满配10T硬盘;支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等;支持本地同步回放及多路同步倒放针对人、车及事件类型,支持快速回放与智能检索功能,大幅提升录像回放和检索效率;支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置;支持萤石、ISUP以及GB28181协议,轻松实现平台接入;",
+    "unit": "台",
+    "wholesalePrice": 275,
+    "keywords": [
+      "DS-7832N-R2(D)",
+      "R高性能2盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-7832n-r2-d-36cf731de2.jpg"
+  },
+  {
+    "id": "ds-7816n-r2-c-9bd26a2fe7",
+    "category": "cctv",
+    "model": "DS-7816N-R2(C)",
+    "name": "R高性能2盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP标准的众多主流厂商网络摄像机;支持接入H.265、Smart265、H.264、Smart264视频编码码流;解码性能强劲,最大支持12路1080P解码(开启SVC增强模式后,可提升至16路1080P解码);支持800万像素高清网络视频的预览、存储与回放;支持HDMI与VGA输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出;自带2个SATA接口,最大支持满配10T硬盘;支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等;最大支持4/8/16/16路本地同步回放;针对人、车及事件类型,支持快速回放与智能检索功能,大幅提升录像回放和检索效率;支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置;支持萤石、ISUP以及GB28181协议,轻松实现平台接入;",
+    "unit": "台",
+    "wholesalePrice": 300,
+    "keywords": [
+      "DS-7816N-R2(C)",
+      "R高性能2盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-7816n-r2-c-9bd26a2fe7.jpg"
+  },
+  {
+    "id": "ds-7932n-r4-d-714147ea0d",
+    "category": "cctv",
+    "model": "DS-7932N-R4(D)",
+    "name": "R高性能4盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP标准的众多主流厂商网络摄像机;支持接入H.265、Smart265、H.264、Smart264视频编码码流;解码性能强劲,最大支持12路1080P解码(开启SVC增强模式后,可提升至16路1080P解码);支持800万像素高清网络视频的预览、存储与回放;支持HDMI与VGA同/异源输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出;自带4个SATA接口,最大支持满配10T硬盘;支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等;支持本地同步回放及多路同步倒放;针对人、车及事件类型,支持快速回放与智能检索功能,大幅提升录像回放和检索效率;支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置;支持萤石、ISUP以及GB28181协议,轻松实现平台接入;",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-7932N-R4(D)",
+      "R高性能4盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-7932n-r4-d-714147ea0d.jpg"
+  },
+  {
+    "id": "ds-8864n-r8-c-v2-135e3b6d48",
+    "category": "cctv",
+    "model": "DS-8864N-R8(C)(V2)",
+    "name": "R高性能8盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP、GB28181标准的网络摄像机支持H.265、H.264编码前端自适应接入支持12路1080P解码(开启解码增强,可提升至16路1080P解码)支持800万像素高清网络视频的预览、存储与回放支持HDMI与VGA异源输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出自带8个SATA接口,最大支持10TB硬盘支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等支持16路本地同步回放针对人、车及事件类型,支持快速回放与检索功能,大幅提升录像回放和检索效率支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置支持萤石、ISUP以及GB28181协议,轻松实现平台接入",
+    "unit": "台",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-8864N-R8(C)(V2)",
+      "R高性能8盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-8864n-r8-c-v2-135e3b6d48.jpg"
+  },
+  {
+    "id": "ds-8832n-r8-d-74a982a573",
+    "category": "cctv",
+    "model": "DS-8832N-R8(D)",
+    "name": "R高性能8盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP、GB28181标准的网络摄像机 支持H.265、H.264编码前端自适应接入支持12路1080P解码(开启解码增强,可提升至16路1080P解码)支持800万像素高清网络视频的预览、存储与回放;支持HDMI与VGA同/异源输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出; 自带8个SATA接口,最大支持10TB硬盘支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等;最大支持16路本地同步回放;针对人、车及事件类型,支持快速回放与检索功能,大幅提升录像回放和检索效率;支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置;支持萤石、ISUP以及GB28181协议,轻松实现平台接入;",
+    "unit": "台",
+    "wholesalePrice": 150,
+    "keywords": [
+      "DS-8832N-R8(D)",
+      "R高性能8盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-8832n-r8-d-74a982a573.jpg"
+  },
+  {
+    "id": "ds-8816n-r8-c-bf50ff63b1",
+    "category": "cctv",
+    "model": "DS-8816N-R8(C)",
+    "name": "R高性能8盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP、GB28181标准的网络摄像机支持H.265、H.264编码前端自适应接入支持12路1080P解码(开启解码增强,可提升至16路1080P解码)支持800万像素高清网络视频的预览、存储与回放支持HDMI与VGA异源输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出自带8个SATA接口,最大支持10TB硬盘支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等支持16路本地同步回放针对人、车及事件类型,支持快速回放与检索功能,大幅提升录像回放和检索效率支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置支持萤石、ISUP以及GB28181协议,轻松实现平台接入",
+    "unit": "台",
+    "wholesalePrice": 175,
+    "keywords": [
+      "DS-8816N-R8(C)",
+      "R高性能8盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-8816n-r8-c-bf50ff63b1.jpg"
+  },
+  {
+    "id": "st6000hkvs002-a02ce4a863",
+    "category": "cctv",
+    "model": "ST6000HKVS002/渠道专用",
+    "name": "希捷监控硬盘",
+    "specs": "6TB容量,3.5英寸,SATA3.0接口,5400RPM空气盘, CMR传统磁记录传输速率180MB/s,流畅存储视频有效防止丢帧高级格式(AF)512e扇区技术,保障硬盘扇区4K对齐满足数据严苛的7*24小时运行可靠性、安全性的需求支持3年有限质保服务适用海拔高度范围-305m至3050m",
+    "unit": "个",
+    "wholesalePrice": 200,
+    "keywords": [
+      "ST6000HKVS002/渠道专用",
+      "希捷监控硬盘",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-disk",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/st6000hkvs002-a02ce4a863.jpg"
+  },
+  {
+    "id": "st8000hkvs002-b17788512d",
+    "category": "cctv",
+    "model": "ST8000HKVS002/渠道专用",
+    "name": "希捷监控硬盘",
+    "specs": "8TB容量,3.5英寸,SATA3.0接口,5400RPM空气盘, CMR传统磁记录传输速率215MB/s,流畅存储视频有效防止丢帧高级格式(AF)512e扇区技术,保障硬盘扇区4K对齐满足数据严苛的7*24小时运行可靠性、安全性的需求支持3年有限质保服务适用海拔高度范围-305m至3050m",
+    "unit": "个",
+    "wholesalePrice": 225,
+    "keywords": [
+      "ST8000HKVS002/渠道专用",
+      "希捷监控硬盘",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-disk",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/st8000hkvs002-b17788512d.jpg"
+  },
+  {
+    "id": "st4000hkvs002-55f81dabbc",
+    "category": "cctv",
+    "model": "ST4000HKVS002/渠道专用",
+    "name": "希捷监控硬盘",
+    "specs": "4TB容量,3.5英寸,SATA3.0接口,5400RPM空气盘, CMR传统磁记录传输速率180MB/s,流畅存储视频有效防止丢帧高级格式(AF)512e扇区技术,保障硬盘扇区4K对齐满足数据严苛的7*24小时运行可靠性、安全性的需求支持3年有限质保服务适用海拔高度范围-305m至3050m",
+    "unit": "个",
+    "wholesalePrice": 250,
+    "keywords": [
+      "ST4000HKVS002/渠道专用",
+      "希捷监控硬盘",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-disk",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/st4000hkvs002-55f81dabbc.jpg"
+  },
+  {
+    "id": "wd85hkvs-78-c3426d05be",
+    "category": "cctv",
+    "model": "WD85HKVS-78/监控盘/渠道专用",
+    "name": "西数监控硬盘",
+    "specs": "8TB容量,3.5英寸,SATA3.0接口,5400RPM空气盘, CMR传统磁记录传输速率215MB/s,流畅存储视频有效防止丢帧高级格式(AF)512e扇区技术,保障硬盘扇区4K对齐满足数据严苛的7*24小时运行可靠性、安全性的需求支持3年有限质保服务适用海拔高度范围-305m至3050m",
+    "unit": "个",
+    "wholesalePrice": 275,
+    "keywords": [
+      "WD85HKVS-78/监控盘/渠道专用",
+      "西数监控硬盘",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-disk",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/wd85hkvs-78-c3426d05be.jpg"
+  },
+  {
+    "id": "wd42hkvs-78-ac349c2b1e",
+    "category": "cctv",
+    "model": "WD42HKVS-78/监控盘/渠道专用",
+    "name": "西数监控硬盘",
+    "specs": "4TB容量,3.5英寸,SATA3.0接口,5400RPM空气盘, CMR传统磁记录传输速率180MB/s,流畅存储视频有效防止丢帧高级格式(AF)512e扇区技术,保障硬盘扇区4K对齐满足数据严苛的7*24小时运行可靠性、安全性的需求支持3年有限质保服务适用海拔高度范围-305m至3050m",
+    "unit": "个",
+    "wholesalePrice": 300,
+    "keywords": [
+      "WD42HKVS-78/监控盘/渠道专用",
+      "西数监控硬盘",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-disk",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/wd42hkvs-78-ac349c2b1e.jpg"
+  },
+  {
+    "id": "wd63hkvs-78-6609f33879",
+    "category": "cctv",
+    "model": "WD63HKVS-78/监控盘/渠道专用",
+    "name": "西数监控硬盘",
+    "specs": "6TB容量,3.5英寸,SATA3.0接口,5400RPM空气盘, CMR传统磁记录传输速率180MB/s,流畅存储视频有效防止丢帧高级格式(AF)512e扇区技术,保障硬盘扇区4K对齐满足数据严苛的7*24小时运行可靠性、安全性的需求支持3年有限质保服务适用海拔高度范围-305m至3050m",
+    "unit": "个",
+    "wholesalePrice": 325,
+    "keywords": [
+      "WD63HKVS-78/监控盘/渠道专用",
+      "西数监控硬盘",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-disk",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/wd63hkvs-78-6609f33879.jpg"
+  },
+  {
+    "id": "ds-1ln6ouspe-e-305-b17284efab",
+    "category": "service",
+    "model": "DS-1LN6OUSPE/E黑色 305米",
+    "name": "室外网线(305米,超五类/六类)",
+    "specs": "支持千兆以太网信号传输无氧铜芯,直流电阻小,信号衰减小聚乙烯(PE)护套,耐磨、抗拉强度高,防水、抗紫外线辐射,使用寿命更长。均匀双绞结构,搭配十字骨架,产品性能稳定,有效降低干扰,确保信号传输质量符合RoHS 2.0 和Reach认证",
+    "unit": "箱",
+    "wholesalePrice": 280,
+    "keywords": [
+      "DS-1LN6OUSPE/E黑色 305米",
+      "室外网线(305米,超五类/六类)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln6ouspe-e-305-b17284efab.jpg"
+  },
+  {
+    "id": "ds-1ln5eo-uu-e-3deb0c799a",
+    "category": "service",
+    "model": "DS-1LN5EO-UU/E 黑色",
+    "name": "室外网线(305米,超五类/六类)",
+    "specs": "支持千兆以太网信号传输无氧铜芯,直流电阻小,信号衰减小环保聚乙烯(PE)护套,耐磨、抗拉强度高,防水、抗紫外线辐射,安全稳定均匀双绞结构,产品性能稳定,有效降低干扰,确保信号传输质量符合RoHS 2.0 和Reach认证",
+    "unit": "箱",
+    "wholesalePrice": 80,
+    "keywords": [
+      "DS-1LN5EO-UU/E 黑色",
+      "室外网线(305米,超五类/六类)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln5eo-uu-e-3deb0c799a.jpg"
+  },
+  {
+    "id": "ds-k3aj305l-dm140-7ed5c940f3",
+    "category": "access",
+    "model": "DS-K3AJ305L/Dm140",
+    "name": "305系列广告门",
+    "specs": "开门方式可通过遥控器、按钮、刷卡、人脸组件等方式控制广告门开关支持开、关门速度,减速角度、加速度调节支持关门力度、开门保持时间调节通道宽度870-1400mm可调标配出货无雷达,遥控器出货标配; 12V门禁电源需单独配置",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-K3AJ305L/Dm140",
+      "305系列广告门",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3aj305l-dm140-7ed5c940f3.jpg"
+  },
+  {
+    "id": "ds-k1t342m-929ff22ed2",
+    "category": "access",
+    "model": "DS-K1T342M",
+    "name": "342系列人脸门禁一体机",
+    "specs": "采用4.3英寸LCD液晶触摸屏,支持本地视频预览,支持实时检测人脸;存储容量:本地支持3000 人脸库、3000 张卡、3000 枚指纹(-F 型号)、15 万条事件记录;采用深度学习算法,面部识别距离0.3m-2.0m,人脸比对时间 <0.2s/人,人脸验证准确率 ≥ 99%;同时支持照片视频防假;采用200万广角宽动态摄像头,采用星光级图像传感器,支持在暗光环境下识别;支持人脸、刷卡(M1卡/IC 卡、手机NFC 卡、CPU 卡序列号、身份证卡序列号)、密码、指纹、二维码、人脸+指纹、人脸+刷卡,人脸或指纹或刷卡或密码、人脸+ 指纹+刷卡等不同组合方式,灵活搭配,适用不同安全等级场所应用;(不同的型号识别模式不同,以 实际设备为准);支持口罩识别模式配置, 可选择提醒佩戴口罩或强制佩戴口罩模式;支持配置呼叫房间号或一键呼叫室内机或管理机;支持和室内机或管理机进行双向对讲;支 持副门口机或围墙机模式;支持手机及PC机WEB端操作配置,可进行人员管理,智能配置,门禁参数等相关设置,方便快捷,无需依附平台软件;支持接入海康互联APP , 实现云门禁,云考勤,云对讲,实现一键开门,考勤管理配置应用。设备可进行本地管理,支持本地注册人脸、查询、设置、管理设备参数,本地考勤配置,本地修改管理员密码、M1卡和NFC关闭开启等功能;支持远程开门时设备端语音播报功能,以便于提醒现场人员门被开启设备支持在认证结果成功或失败时配置个性化的语音播报,可输入自定义文字后转成语音播报或可选择导入自定义音频(WAV格式)。设备支持通过U盘导入/导出加密数据,以确保数据安全性;支持待机广告模式、简洁模式主题模式;外接安全模块:支持通过经销私有RS485 接入门控安全模块,防止主机被恶意破坏的情况下,门锁不被 打开;读卡器模式:支持通过经销私有RS485 或韦根(W26/W34/W27/W35)接入门禁控制器,作为读卡器模式 使用多重认证功能,支持多人组合认证开门,或者多人组合认证+后端远程开门等。",
+    "unit": "台",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-K1T342M",
+      "342系列人脸门禁一体机",
+      "access"
+    ],
+    "tags": [
+      "access-face",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k1t342m-929ff22ed2.jpg"
+  },
+  {
+    "id": "eb29-0d03a0db25",
+    "category": "access",
+    "model": "EB29 经销型开门按钮",
+    "name": "海康威视门禁开门开关出门按钮",
+    "specs": "结构:塑料面板;性能:最大耐电流1.25A,电压250V;输出:常开;类型:适合埋入式电器盒使用;尺寸:86*86mm;重量:0.07kg;",
+    "unit": "个",
+    "wholesalePrice": 375,
+    "keywords": [
+      "EB29 经销型开门按钮",
+      "海康威视门禁开门开关出门按钮",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/eb29-0d03a0db25.jpg"
+  },
+  {
+    "id": "ds-ipc-b12hv3-la-4mm-poe-f-7456bdbce3",
+    "category": "cctv",
+    "model": "DS-IPC-B12HV3-LA(4mm/PoE)(F)",
+    "name": "200万白光全彩筒型PoE网络摄像机",
+    "specs": "海康威视白光全彩筒型网络摄像机,最高分辨率可达200万像素,并在此分辨率下可输出25 fps实时图像支持移动侦测(支持人形检测)与异常侦测支持背光补偿,强光抑制,3D数字降噪,数字宽动态,适应不同环境支持智能补光,实现彩色记录报警事件,可在白光补光/红外补光模式之间切换1个内置麦克风符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 250,
+    "keywords": [
+      "DS-IPC-B12HV3-LA(4mm/PoE)(F)",
+      "200万白光全彩筒型PoE网络摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-ipc-b12hv3-la-4mm-poe-f-7456bdbce3.jpg"
+  },
+  {
+    "id": "ds-ipc-t12hv3-la-2-8mm-poe-f-07d8e3d1a4",
+    "category": "cctv",
+    "model": "DS-IPC-T12HV3-LA(2.8mm/PoE)(F)",
+    "name": "200万白光全彩PoE海螺摄像机",
+    "specs": "海康威视白光全彩海螺型网络摄像机,最高分辨率可达200万像素,并在此分辨率下可输出25 fps实时图像支持移动侦测(支持人形检测)与异常侦测支持背光补偿,强光抑制,3D数字降噪,数字宽动态,适应不同环境智能补光,支持白光/红外双补光,红外光最远可达30 m,白光最远可达20 m1个内置麦克风符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 275,
+    "keywords": [
+      "DS-IPC-T12HV3-LA(2.8mm/PoE)(F)",
+      "200万白光全彩PoE海螺摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-ipc-t12hv3-la-2-8mm-poe-f-07d8e3d1a4.jpg"
+  },
+  {
+    "id": "poe-ds-ipc-b12hv3-la-4mm-f-0cf7ea34cd",
+    "category": "cctv",
+    "model": "POE-DS-IPC-B12HV3-LA(4mm)(F)",
+    "name": "200万白光全彩筒型摄像机",
+    "specs": "海康威视白光全彩筒型网络摄像机,最高分辨率可达200万像素,并在此分辨率下可输出25 fps实时图像支持移动侦测(支持人形检测)与异常侦测支持背光补偿,强光抑制,3D数字降噪,数字宽动态,适应不同环境支持智能补光,实现彩色记录报警事件,可在白光补光/红外补光模式之间切换1个内置麦克风符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 300,
+    "keywords": [
+      "POE-DS-IPC-B12HV3-LA(4mm)(F)",
+      "200万白光全彩筒型摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/poe-ds-ipc-b12hv3-la-4mm-f-0cf7ea34cd.jpg"
+  },
+  {
+    "id": "ds-xs08g-0eb2c27b27",
+    "category": "cctv",
+    "model": "DS-XS08G",
+    "name": "8口千兆交换机",
+    "specs": "8个千兆电口交换容量:16 Gbps,包转发率:11.90 Mpps高强度金属外壳即插即用,无需配置支持6 kV防浪涌支持桌面/壁挂式安装",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-XS08G",
+      "8口千兆交换机",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-xs08g-0eb2c27b27.jpg"
+  },
+  {
+    "id": "ds-3d501r-3e-sc-b-ec855ff603",
+    "category": "cctv",
+    "model": "DS-3D501R-3E(SC)(B)",
+    "name": "千兆光纤收发器(3km,单纤)",
+    "specs": "即插即用,快速转发,无需任何配置,即可高速无损传输数据信号,最长传输距离3km4kV防雷设计,高可靠性准工业级设计,工作温度范围可达到-20~60°C波分复用,单纤数据转发,节约布线成本外壳工业级全金属设计,坚固耐用,散热能力更强提供1个千兆电口,1个千兆光口,SC接口",
+    "unit": "个",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-3D501R-3E(SC)(B)",
+      "千兆光纤收发器(3km,单纤)",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3d501r-3e-sc-b-ec855ff603.jpg"
+  },
+  {
+    "id": "ds-3d501t-3e-sc-b-0a47d7290e",
+    "category": "cctv",
+    "model": "DS-3D501T-3E(SC)(B)",
+    "name": "千兆单模单纤光纤收发器(含多网口款)",
+    "specs": "即插即用,快速转发,无需任何配置,即可高速无损传输数据信号,最长传输距离3km4kV防雷设计,高可靠性准工业级设计,工作温度范围可达到-20~60°C波分复用,单纤数据转发,节约布线成本外壳工业级全金属设计,坚固耐用,散热能力更强提供1个千兆电口,1个千兆光口,SC接口",
+    "unit": "个",
+    "wholesalePrice": 150,
+    "keywords": [
+      "DS-3D501T-3E(SC)(B)",
+      "千兆单模单纤光纤收发器(含多网口款)",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3d501t-3e-sc-b-0a47d7290e.jpg"
+  },
+  {
+    "id": "ds-7808n-r2-c-220b87d4bd",
+    "category": "cctv",
+    "model": "DS-7808N-R2(C)",
+    "name": "R高性能2盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP标准的众多主流厂商网络摄像机;支持接入H.265、Smart265、H.264、Smart264视频编码码流;解码性能强劲,最大支持12路1080P解码(开启SVC增强模式后,可提升至16路1080P解码);支持800万像素高清网络视频的预览、存储与回放;支持HDMI与VGA输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出;自带2个SATA接口,最大支持满配10T硬盘;支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等;最大支持4/8/16/16路本地同步回放;针对人、车及事件类型,支持快速回放与智能检索功能,大幅提升录像回放和检索效率;支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置;支持萤石、ISUP以及GB28181协议,轻松实现平台接入;",
+    "unit": "台",
+    "wholesalePrice": 175,
+    "keywords": [
+      "DS-7808N-R2(C)",
+      "R高性能2盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-7808n-r2-c-220b87d4bd.jpg"
+  },
+  {
+    "id": "ds-8832n-z8-e-4b10c11aef",
+    "category": "cctv",
+    "model": "DS-8832N-Z8(E)",
+    "name": "智臻Z智能NVR",
+    "specs": "可接驳符合ONVIF、RTSP标准的众多主流厂商网络摄像机;支持接入H.265、Smart265、H.264、Smart264视频编码码流;解码性能强劲,最大支持20路1080P解码;最大支持800万像素高清网络视频的预览、存储与回放;支持HDMI与VGA输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出;自带8个SATA接口,最大支持12TB硬盘;新增NVR应用中心,支持高空抛物循迹、电瓶车进梯检测、车辆通行与通道占用等本地智能应用,丰富智能体验;支持NVR后智能分析,具备智能人车侦测、周界防范、目标识别等多种算法,可实现普通IPC的AI赋能;支持接入各类渠道通用、智能、场景智能、专用IPC,实现管理、配置和智能应用呈现;支持全通道智能人车侦测;针对人、车及事件类型,支持快速回放与智能检索功能,大幅提升录像回放和检索效率;支持云服务,通过海康互联APP可实现手机远程预览/回放/配置;支持通过萤石、ISUP以及GB28181协议接入平台;",
+    "unit": "台",
+    "wholesalePrice": 200,
+    "keywords": [
+      "DS-8832N-Z8(E)",
+      "智臻Z智能NVR",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-8832n-z8-e-4b10c11aef.jpg"
+  },
+  {
+    "id": "ds-7916n-z4-e-b487335663",
+    "category": "cctv",
+    "model": "DS-7916N-Z4(E)",
+    "name": "智臻Z智能NVR",
+    "specs": "可接驳符合ONVIF、RTSP标准的众多主流厂商网络摄像机;支持接入H.265、Smart265、H.264、Smart264视频编码码流;解码性能强劲,最大支持20路1080P解码;最大支持800万像素高清网络视频的预览、存储与回放;支持HDMI与VGA输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出;自带4个SATA接口,最大支持12TB硬盘;新增NVR应用中心,支持高空抛物循迹、电瓶车进梯检测、车辆通行与通道占用等本地智能应用,丰富智能体验;支持NVR后智能分析,具备智能人车侦测、周界防范、目标识别等多种算法,可实现普通IPC的AI赋能;支持接入各类渠道通用、智能、场景智能、专用IPC,实现管理、配置和智能应用呈现;支持全通道智能人车侦测;针对人、车及事件类型,支持快速回放与智能检索功能,大幅提升录像回放和检索效率;支持云服务,通过海康互联APP可实现手机远程预览/回放/配置;支持通过萤石、ISUP以及GB28181协议接入平台;",
+    "unit": "台",
+    "wholesalePrice": 225,
+    "keywords": [
+      "DS-7916N-Z4(E)",
+      "智臻Z智能NVR",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-7916n-z4-e-b487335663.jpg"
+  },
+  {
+    "id": "ds-88100n-r16-4k-c-f899d10e48",
+    "category": "cctv",
+    "model": "DS-88100N-R16/4K(C)",
+    "name": "R/4K全高清16盘位录像机",
+    "specs": "可接驳符合ONVIF、RTSP标准的众多主流厂商网络摄像机 支持接入H.265、Smart265、H.264、Smart264视频编码码流 解码性能强劲,最大支持24路1080P解码支持1200万像素高清网络视频的预览、存储与回放支持HDMI与VGA同/异源输出,HDMI最大支持4K超高清显示输出,VGA支持1080P高清显示输出 自带16个SATA接口,最大支持满配16T硬盘支持IP设备集中管理,包括IP设备一键添加、参数配置、批量升级、导入/导出等最大支持16路本地同步回放针对人、车及事件类型,支持快速回放与智能检索功能,大幅提升录像回放和检索效率支持萤石云服务,通过海康互联APP可实现手机远程预览/回放/配置支持萤石、ISUP以及GB28181协议,轻松实现平台接入",
+    "unit": "台",
+    "wholesalePrice": 250,
+    "keywords": [
+      "DS-88100N-R16/4K(C)",
+      "R/4K全高清16盘位录像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-nvr",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-88100n-r16-4k-c-f899d10e48.jpg"
+  },
+  {
+    "id": "ds-2cd1245-la-6mm-e-poe-c37f0c310c",
+    "category": "cctv",
+    "model": "DS-2CD1245-LA(6mm)(E) PoE",
+    "name": "400万白光全彩筒型PoE网络摄像机",
+    "specs": "最高分辨率可达2560 × 1440 @25 fps支持SmartIR,防止夜间红外过曝支持背光补偿,强光抑制,3D数字降噪,数字宽动态,适应不同使用环境支持开放型网络视频接口,ISAPI,SDK,GB28181协议1个内置麦克风智能补光,支持白光/红外双补光符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 275,
+    "keywords": [
+      "DS-2CD1245-LA(6mm)(E) PoE",
+      "400万白光全彩筒型PoE网络摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd1245-la-6mm-e-poe-c37f0c310c.jpg"
+  },
+  {
+    "id": "ds-2cd1245-la-4mm-e-poe-b14d94e5f1",
+    "category": "cctv",
+    "model": "DS-2CD1245-LA(4mm)(E) PoE",
+    "name": "400万白光全彩筒型PoE网络摄像机",
+    "specs": "最高分辨率可达2560 × 1440 @25 fps支持SmartIR,防止夜间红外过曝支持背光补偿,强光抑制,3D数字降噪,数字宽动态,适应不同使用环境支持开放型网络视频接口,ISAPI,SDK,GB28181协议1个内置麦克风智能补光,支持白光/红外双补光符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 300,
+    "keywords": [
+      "DS-2CD1245-LA(4mm)(E) PoE",
+      "400万白光全彩筒型PoE网络摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd1245-la-4mm-e-poe-b14d94e5f1.jpg"
+  },
+  {
+    "id": "ds-2cd3t46slm-ls-2-8mm-31b127d249",
+    "category": "cctv",
+    "model": "DS-2CD3T46SLM-LS(2.8mm)",
+    "name": "400万观澜大模型摄像机",
+    "specs": "基于Transformer架构海康视觉大模型,通过深度建模真实场景的时空特征,实现多维语义精准分类与细粒度目标识别,显著提升周界场景的检出率及检准率搭载超强算力芯片,实现大于亿级参量的大模型端侧高效部署,支持小目标精准检测和目标分类去重,以卓越性能重新定义智能安防周界高灵敏度传感器,满足低照度下的监控需求,为智能应用提供更清晰的视频流输入,全面提升智能业务处理的准确度搭载 AI-ISP 降噪技术通过融合去噪卷积神经网络与深度学习算法,能够智能识别并抑制图像中的噪声,在提升画面整体清晰度的同时有效保留细节纹理,显著改善低光照、高感光等复杂场景下的成像质量,最终输出更纯净、细腻的视觉画面最高分辨率可达2560× 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,120 dB宽动态1个内置麦克风,1个内置扬声器,支持双向语音对讲支持1路报警输入,1路报警输出(报警输出最大支持AC24 V/DC24 V,1 A),1路音频输入,1路音频输出支持:DC12 V,100 mA电源输出,可用于拾音器供电支持白光/红外双补光,红外最远可达60 m,白光最远可达50 m符合IP67防尘防水设计,可靠性高支持观澜编码,对人、机动车等关键目标进行解析,关键目标分配更多码率,背景进行压缩降低存储占用,兼顾画质与效率",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-2CD3T46SLM-LS(2.8mm)",
+      "400万观澜大模型摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3t46slm-ls-2-8mm-31b127d249.jpg"
+  },
+  {
+    "id": "ds-2cd1245-la-12mm-e-poe-a6a36abdc9",
+    "category": "cctv",
+    "model": "DS-2CD1245-LA(12mm)(E) PoE",
+    "name": "400万白光全彩筒型PoE网络摄像机",
+    "specs": "最高分辨率可达2560 × 1440 @25 fps支持SmartIR,防止夜间红外过曝支持背光补偿,强光抑制,3D数字降噪,数字宽动态,适应不同使用环境支持开放型网络视频接口,ISAPI,SDK,GB28181协议1个内置麦克风智能补光,支持白光/红外双补光符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-2CD1245-LA(12mm)(E) PoE",
+      "400万白光全彩筒型PoE网络摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd1245-la-12mm-e-poe-a6a36abdc9.jpg"
+  },
+  {
+    "id": "ds-2cd1345v2-la-4mm-e-c811a9838e",
+    "category": "cctv",
+    "model": "DS-2CD1345V2-LA(4mm)(E)",
+    "name": "1系列400万白光全彩摄像机",
+    "specs": "最高分辨率可达2560 × 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,数字宽动态支持人形检测支持开放型网络视频接口,ISAPI,SDK,GB28181协议智能补光,支持白光/红外双补光,红外最远可达30 m,白光最远可达20 m1个内置麦克风符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 150,
+    "keywords": [
+      "DS-2CD1345V2-LA(4mm)(E)",
+      "1系列400万白光全彩摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd1345v2-la-4mm-e-c811a9838e.jpg"
+  },
+  {
+    "id": "ds-2cd3t66wdv3-l-4mm-b-6924dadb01",
+    "category": "cctv",
+    "model": "DS-2CD3T66WDV3-L(4mm)(B)",
+    "name": "600万白光全彩筒型网络摄像机",
+    "specs": "最高分辨率可达3200 × 1800 @20 fps支持越界侦测,区域入侵侦测 支持背光补偿,强光抑制,3D数字降噪,120 dB宽动态支持1个RJ45 10 M/100 M自适应以太网口,1个内置麦克风支持白光/红外双补光,红外光最远可达50 m,白光最远可达30 m符合IP66防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 175,
+    "keywords": [
+      "DS-2CD3T66WDV3-L(4mm)(B)",
+      "600万白光全彩筒型网络摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3t66wdv3-l-4mm-b-6924dadb01.jpg"
+  },
+  {
+    "id": "ds-2cd1345dv2-la-4mm-e-59f923f3da",
+    "category": "cctv",
+    "model": "DS-2CD1345DV2-LA(4mm)(E)",
+    "name": "400万白光全彩海螺摄像机",
+    "specs": "最高分辨率可达2560 × 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,数字宽动态支持人形检测支持开放型网络视频接口,ISAPI,SDK,GB28181协议智能补光,支持白光/红外双补光,红外最远可达30 m,白光最远可达20 m1个内置麦克风符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 200,
+    "keywords": [
+      "DS-2CD1345DV2-LA(4mm)(E)",
+      "400万白光全彩海螺摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd1345dv2-la-4mm-e-59f923f3da.jpg"
+  },
+  {
+    "id": "ds-2cd3t46slm-ls-4mm-c4d292cecc",
+    "category": "cctv",
+    "model": "DS-2CD3T46SLM-LS(4mm)",
+    "name": "400万观澜大模型摄像机",
+    "specs": "基于Transformer架构海康视觉大模型,通过深度建模真实场景的时空特征,实现多维语义精准分类与细粒度目标识别,显著提升周界场景的检出率及检准率搭载超强算力芯片,实现大于亿级参量的大模型端侧高效部署,支持小目标精准检测和目标分类去重,以卓越性能重新定义智能安防周界高灵敏度传感器,满足低照度下的监控需求,为智能应用提供更清晰的视频流输入,全面提升智能业务处理的准确度搭载 AI-ISP 降噪技术通过融合去噪卷积神经网络与深度学习算法,能够智能识别并抑制图像中的噪声,在提升画面整体清晰度的同时有效保留细节纹理,显著改善低光照、高感光等复杂场景下的成像质量,最终输出更纯净、细腻的视觉画面最高分辨率可达2560× 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,120 dB宽动态1个内置麦克风,1个内置扬声器,支持双向语音对讲支持1路报警输入,1路报警输出(报警输出最大支持AC24 V/DC24 V,1 A),1路音频输入,1路音频输出支持:DC12 V,100 mA电源输出,可用于拾音器供电支持白光/红外双补光,红外最远可达60 m,白光最远可达50 m符合IP67防尘防水设计,可靠性高支持观澜编码,对人、机动车等关键目标进行解析,关键目标分配更多码率,背景进行压缩降低存储占用,兼顾画质与效率",
+    "unit": "台",
+    "wholesalePrice": 225,
+    "keywords": [
+      "DS-2CD3T46SLM-LS(4mm)",
+      "400万观澜大模型摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3t46slm-ls-4mm-c4d292cecc.jpg"
+  },
+  {
+    "id": "ds-2cd1345v2-la-2-8mm-e-22ec7fd766",
+    "category": "cctv",
+    "model": "DS-2CD1345V2-LA(2.8mm)(E)",
+    "name": "1系列400万白光全彩摄像机",
+    "specs": "最高分辨率可达2560 × 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,数字宽动态支持人形检测支持开放型网络视频接口,ISAPI,SDK,GB28181协议智能补光,支持白光/红外双补光,红外最远可达30 m,白光最远可达20 m1个内置麦克风符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 250,
+    "keywords": [
+      "DS-2CD1345V2-LA(2.8mm)(E)",
+      "1系列400万白光全彩摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd1345v2-la-2-8mm-e-22ec7fd766.jpg"
+  },
+  {
+    "id": "ds-2cd1345v2-la-6mm-e-3db75e82be",
+    "category": "cctv",
+    "model": "DS-2CD1345V2-LA(6mm)(E)",
+    "name": "1系列400万白光全彩摄像机",
+    "specs": "最高分辨率可达2560 × 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,数字宽动态支持人形检测支持开放型网络视频接口,ISAPI,SDK,GB28181协议智能补光,支持白光/红外双补光,红外最远可达30 m,白光最远可达20 m1个内置麦克风符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 275,
+    "keywords": [
+      "DS-2CD1345V2-LA(6mm)(E)",
+      "1系列400万白光全彩摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd1345v2-la-6mm-e-3db75e82be.jpg"
+  },
+  {
+    "id": "ds-2cd3t47swda4-ltz-4-6mm-2e15301c03",
+    "category": "cctv",
+    "model": "DS-2CD3T47SWDA4-LTZ(4/6mm)",
+    "name": "400万单点变焦臻全彩2.0智能摄像机",
+    "specs": "全彩级高灵敏度传感器,F1.0超大光圈镜头,为智能应用提供更清晰的视频流输入,全面提升智能业务处理的准确度支持越界侦测,区域入侵侦测,进入区域侦测和离开区域侦测最高分辨率可达2560 × 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,120 dB宽动态支持柔光灯补光,照射距离最远可达30 m2个内置麦克风,1个内置扬声器,支持双向语音对讲符合IP67防尘防水设计,可靠性高支持观澜编码,对人、机动车等关键目标进行解析,关键目标分配更多码率,背景进行压缩降低存储占用,兼顾画质与效率",
+    "unit": "台",
+    "wholesalePrice": 300,
+    "keywords": [
+      "DS-2CD3T47SWDA4-LTZ(4/6mm)",
+      "400万单点变焦臻全彩2.0智能摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3t47swda4-ltz-4-6mm-2e15301c03.jpg"
+  },
+  {
+    "id": "ds-2cd3t47swdv3-ltz-4-6mm-33d25088e8",
+    "category": "cctv",
+    "model": "DS-2CD3T47SWDV3-LTZ(4/6mm)",
+    "name": "400万单点变焦臻全彩2.0网络摄像机",
+    "specs": "全彩级高灵敏度传感器,F1.0超大光圈镜头,提供更清晰的视频流输入海康自研AI ISP图像处理引擎,影像随场景自适应,夜视效果随时在线最高分辨率可达2560 × 1440 @25 fps,在该分辨率下可输出实时图像内置麦克风&扬声器,喊话对讲全兼顾人/车目标分类,报警精准减打扰支持背光补偿,强光抑制,3D数字降噪,120 dB宽动态适应不同监控环境海康自研观澜编码lite,省存储,画质稳支持柔光灯补光,照射距离最远可达30 m符合IP67防尘防水设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-2CD3T47SWDV3-LTZ(4/6mm)",
+      "400万单点变焦臻全彩2.0网络摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3t47swdv3-ltz-4-6mm-33d25088e8.jpg"
+  },
+  {
+    "id": "ds-2cd3746fwda3-f-izs-2-7-12mm-a7477406c6",
+    "category": "cctv",
+    "model": "DS-2CD3746FWDA3/F-IZS(2.7-12mm)",
+    "name": "4MP人脸抓拍摄像机",
+    "specs": "采用深度学习硬件及算法,提供精准的人车分类侦测,支持越界侦测,区域入侵侦测,进入区域侦测和离开区域侦测,支持声音报警联动支持对人脸抓拍功能最高分辨率可达2560 × 1440 @25 fps,在该分辨率下可输出实时图像支持背光补偿,强光抑制,3D数字降噪,120 dB宽动态,适应不同视频环境支持电动变焦1个内置麦克风,1个内置扬声器,支持双向语音对讲支持最大256 GB MicroSD/MicroSDHC/MicroSDXC卡本地存储支持1路报警输入,1路报警输出(报警输出最大支持AC24 V/DC24 V,1 A),1路音频输入,1路音频输出FWDA3/F-IZS型号支持:DC12 V,100 mA电源输出,建议用于拾音器供电采用高效阵列红外灯,使用寿命长,红外照射距离最远可达30 m符合IP66防尘防水及IK10防暴设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-2CD3746FWDA3/F-IZS(2.7-12mm)",
+      "4MP人脸抓拍摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3746fwda3-f-izs-2-7-12mm-a7477406c6.jpg"
+  },
+  {
+    "id": "ds-2cd3526fwda3-its-dt-2mm-poe-05ed64b919",
+    "category": "cctv",
+    "model": "DS-2CD3526FWDA3-ITS/DT(2mm) PoE",
+    "name": "200万防遮挡电梯电瓶车智能检测PoE摄像机",
+    "specs": "最高分辨率可达1920 × 1080@25 fps,在该分辨率下可输出实时图像采用高效阵列红外灯,使用寿命长,红外照射距离最远可达10 m遮挡检测:内置ToF传感器,可有效检测遮挡摄像机的行为,摄像机检测角度最大25°,检测距离默认30 cm支持1路报警输入,1路报警输出,报警输出最大支持DC60 V,2 A内置MicroSD/MicroSDHC/MicroSDXC 插槽,最大支持512 GB1个内置麦克风,1个内置扬声器,支持双向语音对讲符合IK08防暴设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 150,
+    "keywords": [
+      "DS-2CD3526FWDA3-ITS/DT(2mm) PoE",
+      "200万防遮挡电梯电瓶车智能检测PoE摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3526fwda3-its-dt-2mm-poe-05ed64b919.jpg"
+  },
+  {
+    "id": "ds-2cd3546fwda3-its-dt-4mm-poe-f630eceef9",
+    "category": "cctv",
+    "model": "DS-2CD3546FWDA3-ITS/DT(4mm) PoE",
+    "name": "400万防遮挡电梯电瓶车智能检测PoE摄像机",
+    "specs": "最高分辨率可达2560 × 1440@25 fps,在该分辨率下可输出实时图像采用高效阵列红外灯,使用寿命长,红外照射距离最远可达10 m遮挡检测:内置ToF传感器,可有效检测遮挡摄像机的行为,摄像机检测角度最大25°,检测距离默认30 cm支持1路报警输入,1路报警输出,报警输出最大支持DC60 V,2 A内置MicroSD/MicroSDHC/MicroSDXC 插槽,最大支持512 GB1个内置麦克风,1个内置扬声器,支持双向语音对讲符合IK08防暴设计,可靠性高",
+    "unit": "台",
+    "wholesalePrice": 175,
+    "keywords": [
+      "DS-2CD3546FWDA3-ITS/DT(4mm) PoE",
+      "400万防遮挡电梯电瓶车智能检测PoE摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3546fwda3-its-dt-4mm-poe-f630eceef9.jpg"
+  },
+  {
+    "id": "ds-2cd3t46wdv3-l-2-8mm-e-poe-821f98bbed",
+    "category": "cctv",
+    "model": "DS-2CD3T46WDV3-L(2.8mm)(E) PoE",
+    "name": "400万白光全彩筒型PoE网络摄像机",
+    "specs": "海康威视白光全彩筒型网络摄像机,最高分辨率可达400万像素,并在此分辨率下可输出25 fps实时图像,图像更流畅支持1个RJ45 10 M/100 M自适应以太网口,1个内置麦克风支持2种Smart侦测:越界侦测,区域入侵侦测适用于道路、仓库、地下停车场、酒吧、管道、园区等光线较暗或无光照环境且要求高清画质的场所支持背光补偿,强光抑制,3D数字降噪,120 dB宽动态,适应不同环境智能补光,支持白光/红外双补光,红外光最远可达50 m,白光最远可达30 m符合IP67防尘防水设计,可靠性高支持人形检测自研观澜编码Lite,省存储,画质稳",
+    "unit": "台",
+    "wholesalePrice": 200,
+    "keywords": [
+      "DS-2CD3T46WDV3-L(2.8mm)(E) PoE",
+      "400万白光全彩筒型PoE网络摄像机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2cd3t46wdv3-l-2-8mm-e-poe-821f98bbed.jpg"
+  },
+  {
+    "id": "ds-2dc6423mw-de-j-poe-3778f44ff2",
+    "category": "cctv",
+    "model": "DS-2DC6423MW-DE(J) PoE",
+    "name": "6寸400万23倍白光全彩PoE球机",
+    "specs": "支持POE和DC36V供电 400万23倍光学变倍,16倍数字变倍适用于交通道路、广场、公园、出入口、园区周界等场景设备支持人车检测信息叠加至码流,配合smart nvr配合实现图搜或文搜的功能采用高效补光阵列,红外补光150m,白光补光100m支持区域入侵侦测、越界侦测等智能侦测功能支持最大2560×1440@30fps高清画面输出支持双mic拾音功能内置加热玻璃,有效除雾最大支持512G microSD卡存储",
+    "unit": "台",
+    "wholesalePrice": 225,
+    "keywords": [
+      "DS-2DC6423MW-DE(J) PoE",
+      "6寸400万23倍白光全彩PoE球机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2dc6423mw-de-j-poe-3778f44ff2.jpg"
+  },
+  {
+    "id": "ds-2dc4425dw-de-j-poe-f05754f1bc",
+    "category": "cctv",
+    "model": "DS-2DC4425DW-DE(J) PoE",
+    "name": "4寸400万25倍双光PoE球机",
+    "specs": "支持POE与DC12V供电400万25倍光学变倍,16倍数字变倍适用于交通道路,广场、公园、出入口、园区周界等场景设备支持人车检测信息叠加至码流,配合smart nvr配合实现图搜或文搜的功能采用高效补光阵列,红外补光100m,白光补光30m支持区域入侵侦测、越界侦测等智能侦测功能支持最大2560×1440@30fps高清画面输出支持双mic拾音功能  内置加热玻璃,有效除雾最大支持512G microSD卡存储",
+    "unit": "台",
+    "wholesalePrice": 250,
+    "keywords": [
+      "DS-2DC4425DW-DE(J) PoE",
+      "4寸400万25倍双光PoE球机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2dc4425dw-de-j-poe-f05754f1bc.jpg"
+  },
+  {
+    "id": "ds-3e1510p-110w-ev4-poe-b9b35421af",
+    "category": "cctv",
+    "model": "DS-3E1510P-110W-EV4 PoE",
+    "name": "云管千兆PoE交换机(高功率)",
+    "specs": "8个千兆PoE电口,1个千兆电口,1个千兆光口交换容量:20 Gbps,包转发率:14.88 Mpps符合IEEE802.3af/at供电标准,整机PoE功率110 W支持PoE看门狗,故障终端自动重启支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、PoE带机检测、网络拓扑、重启PoE、配置VLAN支持6 kV防浪涌支持桌面/壁挂式安装",
+    "unit": "台",
+    "wholesalePrice": 275,
+    "keywords": [
+      "DS-3E1510P-110W-EV4 PoE",
+      "云管千兆PoE交换机(高功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1510p-110w-ev4-poe-b9b35421af.jpg"
+  },
+  {
+    "id": "ds-3e1518p-230w-ev1-poe-5e7079acac",
+    "category": "cctv",
+    "model": "DS-3E1518P-230W-EV1 PoE",
+    "name": "云管千兆PoE交换机(机架式/高功率)",
+    "specs": "16个千兆PoE电口,1个千兆电口,1个千兆光口交换容量:56Gbps,包转发率:41.66Mpps符合IEEE802.3af/at供电标准,整机PoE功率230W支持PoE看门狗,故障终端自动重启支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、PoE带机检测、网络拓扑、重启PoE、配置VLAN支持6kV防浪涌支持机架式安装",
+    "unit": "台",
+    "wholesalePrice": 300,
+    "keywords": [
+      "DS-3E1518P-230W-EV1 PoE",
+      "云管千兆PoE交换机(机架式/高功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1518p-230w-ev1-poe-5e7079acac.jpg"
+  },
+  {
+    "id": "ds-3e1505-ev4-60bf6e0eca",
+    "category": "cctv",
+    "model": "DS-3E1505-EV4",
+    "name": "云管千兆交换机(桌面式)",
+    "specs": "5个千兆电口交换容量:14 Gbps,包转发率:10.42 Mpps支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、网络拓扑、配置VLAN支持6 kV防浪涌支持桌面/壁挂式安装",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-3E1505-EV4",
+      "云管千兆交换机(桌面式)",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1505-ev4-60bf6e0eca.jpg"
+  },
+  {
+    "id": "ds-3e1508-ev4-56e16beccb",
+    "category": "cctv",
+    "model": "DS-3E1508-EV4",
+    "name": "云管千兆交换机",
+    "specs": "8个千兆电口交换容量:16 Gbps,包转发率:11.9 Mpps支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、网络拓扑、配置VLAN支持6 kV防浪涌支持桌面/壁挂式安装",
+    "unit": "台",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-3E1508-EV4",
+      "云管千兆交换机",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1508-ev4-56e16beccb.jpg"
+  },
+  {
+    "id": "ds-xs10g-mp-poe-17a48f6737",
+    "category": "cctv",
+    "model": "DS-XS10G-MP PoE",
+    "name": "X系列千兆PoE交换机(桌面式/中功率)",
+    "specs": "支持8个千兆PoE电口,2个千兆电口整机最大PoE输出功率80 W单端口最大PoE输出功率30 W支持桌面/壁挂式安装符合IEEE802.3af/at供电标准",
+    "unit": "台",
+    "wholesalePrice": 150,
+    "keywords": [
+      "DS-XS10G-MP PoE",
+      "X系列千兆PoE交换机(桌面式/中功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-xs10g-mp-poe-17a48f6737.jpg"
+  },
+  {
+    "id": "ds-3e1526p-370w-e-b-poe-edc2e1adcc",
+    "category": "cctv",
+    "model": "DS-3E1526P-370W-E(B) PoE",
+    "name": "云管千兆PoE交换机(高功率)",
+    "specs": "提供24个千兆PoE电口,1个千兆电口,1个千兆光口交换容量:56Gbps,包转发率:41.66Mpps支持IEEE 802.3at/af标准,整机PoE功率370WPD功率智能检测系统级过载保护支持PoE看门狗,故障终端自动重启支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、PoE带机检测、网络拓扑、重启PoE、配置VLAN支持6KV防浪涌支持机架式安装",
+    "unit": "台",
+    "wholesalePrice": 175,
+    "keywords": [
+      "DS-3E1526P-370W-E(B) PoE",
+      "云管千兆PoE交换机(高功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1526p-370w-e-b-poe-edc2e1adcc.jpg"
+  },
+  {
+    "id": "ds-xs06g-p-poe-c87f4ee5c6",
+    "category": "cctv",
+    "model": "DS-XS06G-P PoE",
+    "name": "千兆PoE交换机(桌面式/低功率)",
+    "specs": "支持4个千兆PoE电口,2个千兆电口整机最大PoE输出功率35 W单端口最大PoE输出功率30 W支持桌面/壁挂式安装符合IEEE802.3af/at供电标准",
+    "unit": "台",
+    "wholesalePrice": 200,
+    "keywords": [
+      "DS-XS06G-P PoE",
+      "千兆PoE交换机(桌面式/低功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-xs06g-p-poe-c87f4ee5c6.jpg"
+  },
+  {
+    "id": "ds-3e0510p-110w-ev5-poe-a858530a27",
+    "category": "cctv",
+    "model": "DS-3E0510P-110W-EV5 PoE",
+    "name": "桌面式千兆高功率PoE交换机",
+    "specs": "提供8个千兆PoE电口,1个千兆电口, 1个千兆光口交换容量:20Gbps,包转发率:14.88Mpps符合IEEE802.3af/at供电标准,整机PoE功率110WPD功率智能检测系统级过载保护支持6KV防浪涌支持桌面/壁挂式安装",
+    "unit": "台",
+    "wholesalePrice": 225,
+    "keywords": [
+      "DS-3E0510P-110W-EV5 PoE",
+      "桌面式千兆高功率PoE交换机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e0510p-110w-ev5-poe-a858530a27.jpg"
+  },
+  {
+    "id": "ds-3e1524-e-c-bc8ef8ff50",
+    "category": "cctv",
+    "model": "DS-3E1524-E(C)",
+    "name": "云管千兆交换机",
+    "specs": "24个千兆电口交换容量:48 Gbps,包转发率:35.71 Mpps支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、网络拓扑、配置VLAN支持6 kV防浪涌支持机架式安装",
+    "unit": "台",
+    "wholesalePrice": 250,
+    "keywords": [
+      "DS-3E1524-E(C)",
+      "云管千兆交换机",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1524-e-c-bc8ef8ff50.jpg"
+  },
+  {
+    "id": "ds-3wf-s1000m-e-g-c15a991e10",
+    "category": "cctv",
+    "model": "DS-3WF-S1000M-E/G/升级",
+    "name": "1千米 5GHz千兆拨码网桥",
+    "specs": "安全:智能识别终端 终端准入管控可靠:无线抗干扰 故障可自愈智简:APP、客户端统一管理 拓扑可视化、智能运维全千兆网口拨码快速配对点对点,点对多点传输稳定不卡顿",
+    "unit": "台",
+    "wholesalePrice": 275,
+    "keywords": [
+      "DS-3WF-S1000M-E/G/升级",
+      "1千米 5GHz千兆拨码网桥",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3wf-s1000m-e-g-c15a991e10.jpg"
+  },
+  {
+    "id": "ds-3wf-xe100-e-b-ed6d40eebc",
+    "category": "cctv",
+    "model": "DS-3WF-XE100-E(B)",
+    "name": "X系列 100米 2.4GHz电梯网桥(套装)",
+    "specs": "可靠:无线抗干扰 故障可自愈智简:客户端统一管理、拓扑可视化、智能运维。成对包装,免配置。传输稳定不卡顿",
+    "unit": "对",
+    "wholesalePrice": 300,
+    "keywords": [
+      "DS-3WF-XE100-E(B)",
+      "X系列 100米 2.4GHz电梯网桥(套装)",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3wf-xe100-e-b-ed6d40eebc.jpg"
+  },
+  {
+    "id": "ds-3e0318sp-130w-e-poe-6a24d966e4",
+    "category": "cctv",
+    "model": "DS-3E0318SP-130W-E PoE",
+    "name": "机架式千兆上行低功率PoE交换机",
+    "specs": "支持16个百兆PoE电口,1个千兆电口,1个千兆光电复用口 支持IEEE 802.3at/af支持IEEE 802.3、IEEE 802.3u、IEEE 802.3x支持红口保障支持上行口链路聚合支持下行口端口隔离最远传输距离可达200-300米,网线类型与质量、终端网口性能均会影响传输距离支持6 KV防浪涌(PoE口)支持PoE输出功率管理百兆网络接入设计线速转发、无阻塞设计 存储转发交换方式坚固式高强度金属外壳",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-3E0318SP-130W-E PoE",
+      "机架式千兆上行低功率PoE交换机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e0318sp-130w-e-poe-6a24d966e4.jpg"
+  },
+  {
+    "id": "ds-3wf-t100p-e-p-poe-d5eda396ca",
+    "category": "cctv",
+    "model": "DS-3WF-T100P-E/P PoE",
+    "name": "300米标准PoE输入输出电梯网桥",
+    "specs": "安全:智能识别终端 终端准入管控可靠:无线抗干扰 故障可自愈智简:APP、客户端统一管理 拓扑可视化、智能运维成对包装,免配置传输稳定不卡顿机房端支持标准PoE受电摄像机端支持标准PoE供电",
+    "unit": "对",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-3WF-T100P-E/P PoE",
+      "300米标准PoE输入输出电梯网桥",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3wf-t100p-e-p-poe-d5eda396ca.jpg"
+  },
+  {
+    "id": "ds-3e1510-ev4-2eaf1ac7c0",
+    "category": "cctv",
+    "model": "DS-3E1510-EV4",
+    "name": "云管千兆交换机",
+    "specs": "8个千兆电口,2个千兆光口交换容量:20 Gbps,包转发率:14.88 Mpps支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、网络拓扑、配置VLAN支持6 kV防浪涌支持桌面/壁挂式安装",
+    "unit": "台",
+    "wholesalePrice": 150,
+    "keywords": [
+      "DS-3E1510-EV4",
+      "云管千兆交换机",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1510-ev4-2eaf1ac7c0.jpg"
+  },
+  {
+    "id": "ds-3e1505p-60w-ev4-3bd4128490",
+    "category": "cctv",
+    "model": "DS-3E1505P-60W-EV4",
+    "name": "云管千兆交换机(桌面式/高功率)",
+    "specs": "4个千兆PoE电口,1个千兆电口交换容量:14 Gbps,包转发率:10.42 Mpps符合IEEE802.3af/at供电标准,整机PoE功率60 W支持PoE看门狗,故障终端自动重启支持APP与本地客户端管理,一个平台管理安防和网络APP支持快速打标签、PoE带机检测、网络拓扑、重启PoE、配置VLAN支持6 kV防浪涌支持桌面/壁挂式安装",
+    "unit": "台",
+    "wholesalePrice": 175,
+    "keywords": [
+      "DS-3E1505P-60W-EV4",
+      "云管千兆交换机(桌面式/高功率)",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1505p-60w-ev4-3bd4128490.jpg"
+  },
+  {
+    "id": "ds-3e1528p-370w-e-poe-3bcc7ebc77",
+    "category": "cctv",
+    "model": "DS-3E1528P-370W-E PoE",
+    "name": "云管千兆PoE交换机(高功率)",
+    "specs": "24个千兆PoE电口,4个千兆光口交换容量:336Gbps,包转发率:78Mpps符合IEEE802.3af/at供电标准,整机PoE功率370W支持易调试APP管理,一个APP管理安防和网络APP展示网络拓扑、链路拥塞定位、重启PoE、配置VLAN支持6KV防浪涌支持机架式安装",
+    "unit": "台",
+    "wholesalePrice": 200,
+    "keywords": [
+      "DS-3E1528P-370W-E PoE",
+      "云管千兆PoE交换机(高功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-3e1528p-370w-e-poe-3bcc7ebc77.jpg"
+  },
+  {
+    "id": "ds-xs10g-p-poe-af5b810368",
+    "category": "cctv",
+    "model": "DS-XS10G-P PoE",
+    "name": "千兆PoE交换机(桌面式/低功率)",
+    "specs": "支持8个千兆PoE电口,2个千兆电口整机最大PoE输出功率60 W单端口最大PoE输出功率30 W支持桌面/壁挂式安装符合IEEE802.3af/at供电标准",
+    "unit": "台",
+    "wholesalePrice": 225,
+    "keywords": [
+      "DS-XS10G-P PoE",
+      "千兆PoE交换机(桌面式/低功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-xs10g-p-poe-af5b810368.jpg"
+  },
+  {
+    "id": "ds-xs06g-mp-poe-66995e38af",
+    "category": "cctv",
+    "model": "DS-XS06G-MP PoE",
+    "name": "X系列千兆PoE交换机(桌面式/中功率)",
+    "specs": "支持4个千兆PoE电口,2个千兆电口整机最大PoE输出功率40 W单端口最大PoE输出功率30 W支持桌面/壁挂式安装符合IEEE802.3af/at供电标准",
+    "unit": "台",
+    "wholesalePrice": 250,
+    "keywords": [
+      "DS-XS06G-MP PoE",
+      "X系列千兆PoE交换机(桌面式/中功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-xs06g-mp-poe-66995e38af.jpg"
+  },
+  {
+    "id": "ds-xs06-mp-poe-9e29de7506",
+    "category": "cctv",
+    "model": "DS-XS06-MP PoE",
+    "name": "X系列百兆PoE交换机(桌面式/中功率)",
+    "specs": "支持4个百兆PoE电口,2个百兆电口整机PoE功率40 W支持远距离传输支持红口保障",
+    "unit": "台",
+    "wholesalePrice": 275,
+    "keywords": [
+      "DS-XS06-MP PoE",
+      "X系列百兆PoE交换机(桌面式/中功率)",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-poe",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-xs06-mp-poe-9e29de7506.jpg"
+  },
+  {
+    "id": "ds-ccu300-3c67a89432",
+    "category": "service",
+    "model": "DS-CCU300",
+    "name": "型号CCU300 一件1个",
+    "specs": "结构:整体结构采用拼焊结构,牢固、钢性好、牢固可靠防护等级IP55,保护内部设备不受外界恶劣环境的干扰机柜采用主体焊接、部分拼装的结构,保证了防护性采用的是专用户外柜锁,具有良好的防水、防盗性能环境适应性好,能最大限度地降低设备对环境的要求接地系统安全可靠机柜底部进出线缆,有效实现防水、防尘机柜采用抱杆安装方式,具有防虫、防鼠功效机柜采用1.0厚度热度锌板制作",
+    "unit": "个",
+    "wholesalePrice": 230,
+    "keywords": [
+      "DS-CCU300",
+      "型号CCU300 一件1个",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-ccu300-3c67a89432.jpg"
+  },
+  {
+    "id": "ds-l3500-300-tj-3-5-3895c430a2",
+    "category": "service",
+    "model": "DS-L3500/300-TJ(两根装)(3.5米)",
+    "name": "两根装组合立杆(不含挑臂不含地笼)",
+    "specs": "材质采用镀锌钢管,高温静电烤漆工艺,环境适应性好组合后最大高度3500mm,下杆直径114mm,上杆直径76mm,钢管壁厚1.8mm可根据需求组合不同的高度,选配不同的支架,灵活方便底部法兰盘采用Q235钢板,厚度8mm可选配支架有300mm长枪机支架,300mm长球机支架,500mm长枪机支架,500mm长球机支架,及300mm长或500mm长枪球机一体支架需要另外配地笼立杆顶部四面都有法兰,四个方向都可以装支架",
+    "unit": "个",
+    "wholesalePrice": 255,
+    "keywords": [
+      "DS-L3500/300-TJ(两根装)(3.5米)",
+      "两根装组合立杆(不含挑臂不含地笼)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-l3500-300-tj-3-5-3895c430a2.jpg"
+  },
+  {
+    "id": "ds-zj-l500-0-5-c0b89fc963",
+    "category": "service",
+    "model": "DS-ZJ-L500/0.5米",
+    "name": "筒机球机两用",
+    "specs": "长度可选配300mm,500mm",
+    "unit": "个",
+    "wholesalePrice": 280,
+    "keywords": [
+      "DS-ZJ-L500/0.5米",
+      "筒机球机两用",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-zj-l500-0-5-c0b89fc963.jpg"
+  },
+  {
+    "id": "ds-ccu400-2168457721",
+    "category": "service",
+    "model": "DS-CCU400",
+    "name": "型号CCU400 一件1个",
+    "specs": "结构:整体结构采用拼焊结构,牢固、钢性好、牢固可靠防护等级IP55,保护内部设备不受外界恶劣环境的干扰机柜采用主体焊接、部分拼装的结构,保证了防护性采用的是专用户外柜锁,具有良好的防水、防盗性能环境适应性好,能最大限度地降低设备对环境的要求接地系统安全可靠机柜底部进出线缆,有效实现防水、防尘机柜采用抱杆安装方式,具有防虫、防鼠功效机柜采用1.0厚度热度锌板制作",
+    "unit": "个",
+    "wholesalePrice": 80,
+    "keywords": [
+      "DS-CCU400",
+      "型号CCU400 一件1个",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-ccu400-2168457721.jpg"
+  },
+  {
+    "id": "ds-1602zj-h-28cdb3f5c6",
+    "category": "service",
+    "model": "DS-1602ZJ-H",
+    "name": "墙面球机壁装支架",
+    "specs": "壁挂支架\n&nbsp;\n主要特性\n\n快装结构设计,便于球机快速安装\n带有安装调试口,便于穿线、接线,及后期维修\n采用铝合金精密压铸工艺,强度高,结构可靠\n\n&nbsp;\n注意事项\n\n支架选择需注意颜色\n支架安装墙面要求平整\n支架安装墙面承受重量要大于支架和摄像机总重量的3倍\n支架最大承受重量为10KG",
+    "unit": "个",
+    "wholesalePrice": 105,
+    "keywords": [
+      "DS-1602ZJ-H",
+      "墙面球机壁装支架",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1602zj-h-28cdb3f5c6.jpg"
+  },
+  {
+    "id": "ds-1661zj-h-9a1ef162c2",
+    "category": "service",
+    "model": "DS-1661ZJ-H",
+    "name": "球机铝合金支架",
+    "specs": "",
+    "unit": "个",
+    "wholesalePrice": 130,
+    "keywords": [
+      "DS-1661ZJ-H",
+      "球机铝合金支架",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1661zj-h-9a1ef162c2.jpg"
+  },
+  {
+    "id": "ds-l3500-300-tj-c8b92dbd9c",
+    "category": "service",
+    "model": "DS-L3500/300-TJ(一根装)",
+    "name": "一根装组合立杆(不含挑臂不含地笼)",
+    "specs": "材质采用镀锌钢管,高温静电烤漆工艺,环境适应性好组合后最大高度3500mm,下杆直径114mm,上杆直径76mm,钢管壁厚1.8mm可根据需求组合不同的高度,选配不同的支架,灵活方便底部法兰盘采用Q235钢板,厚度8mm可选配支架有300mm长枪机支架,300mm长球机支架,500mm长枪机支架,500mm长球机支架,及300mm长或500mm长枪球机一体支架需要另外配地笼立杆顶部四面都有法兰,四个方向都可以装支架",
+    "unit": "个",
+    "wholesalePrice": 155,
+    "keywords": [
+      "DS-L3500/300-TJ(一根装)",
+      "一根装组合立杆(不含挑臂不含地笼)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-l3500-300-tj-c8b92dbd9c.jpg"
+  },
+  {
+    "id": "ds-2211zj-wp-18e5be62be",
+    "category": "service",
+    "model": "DS-2211ZJ-WP",
+    "name": "多向半球壁装支架",
+    "specs": "无",
+    "unit": "个",
+    "wholesalePrice": 180,
+    "keywords": [
+      "DS-2211ZJ-WP",
+      "多向半球壁装支架",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2211zj-wp-18e5be62be.jpg"
+  },
+  {
+    "id": "ds-1ln5e-s-e-b146c42501",
+    "category": "service",
+    "model": "DS-1LN5E-S/E",
+    "name": "UL阻燃室内网线(超五类、六类)",
+    "specs": "支持千兆以太网信号传输无氧铜芯,直流电阻小,信号衰减小PVC阻燃护套,耐磨、抗拉强度高,安全有保障均匀双绞结构,产品性能稳定,有效降低干扰,确保信号传输质量符合RoHS 2.0 和Reach认证",
+    "unit": "箱",
+    "wholesalePrice": 205,
+    "keywords": [
+      "DS-1LN5E-S/E",
+      "UL阻燃室内网线(超五类、六类)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln5e-s-e-b146c42501.jpg"
+  },
+  {
+    "id": "ds-1ln6-ue-1af8f92c67",
+    "category": "service",
+    "model": "DS-1LN6-UE",
+    "name": "UL阻燃室内网线(超五类、六类)",
+    "specs": "支持千兆以太网信号传输无氧铜芯,直流电阻小,信号衰减小聚氯乙烯(PVC)阻燃护套,耐磨、抗拉强度高,安全有保障。均匀双绞结构,搭配十字骨架,产品性能稳定,有效降低干扰,确保信号传输质量符合RoHS 2.0 和Reach认证",
+    "unit": "箱",
+    "wholesalePrice": 230,
+    "keywords": [
+      "DS-1LN6-UE",
+      "UL阻燃室内网线(超五类、六类)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln6-ue-1af8f92c67.jpg"
+  },
+  {
+    "id": "ds-1rvv2c100-e-200-40ff8a0c20",
+    "category": "service",
+    "model": "DS-1RVV2C100/E 200米",
+    "name": "海康威视两芯RVV电源线",
+    "specs": "无氧铜线芯,电阻低,导电性强,传输损耗低,发热小,更省电。环保绝缘、护被,耐磨耐拉伸,抗潮防冻,抵抗各种恶劣气候,可靠耐用。线芯同心度高,绝缘和护套厚度均匀,防止击穿,符合国家3C认证,全力保障用电安全。线芯绝缘颜色鲜艳,便于区分,便于施工识别。符合RoHS 2.0 环保认证。适用于家庭、酒店、城市建设、工程装修、监控供电、音响布线、道闸供电等应用场景。",
+    "unit": "箱",
+    "wholesalePrice": 255,
+    "keywords": [
+      "DS-1RVV2C100/E 200米",
+      "海康威视两芯RVV电源线",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1rvv2c100-e-200-40ff8a0c20.jpg"
+  },
+  {
+    "id": "ds-1ln5eusc0-e-305-6a6232078e",
+    "category": "service",
+    "model": "DS-1LN5EUSC0/E 灰色 305米",
+    "name": "常规PVC网线(305米,超五类/六类)",
+    "specs": "支持千兆以太网信号传输。无氧铜芯,直流电阻小,信号衰减小。PVC护套,耐磨、抗拉强度高,保障安全。均匀双绞结构,产品性能稳定,有效降低干扰,确保信号传输质量。符合RoHS 2.0 和Reach认证。",
+    "unit": "箱",
+    "wholesalePrice": 280,
+    "keywords": [
+      "DS-1LN5EUSC0/E 灰色 305米",
+      "常规PVC网线(305米,超五类/六类)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln5eusc0-e-305-6a6232078e.jpg"
+  },
+  {
+    "id": "ds-1rvv3c150-e-200-404a6d452c",
+    "category": "service",
+    "model": "DS-1RVV3C150/E 200米",
+    "name": "无氧铜芯 PVC材质抗拉耐磨耐用电源线",
+    "specs": "无氧铜线芯,电阻低,导电性强,传输损耗低,发热小,更省电。环保绝缘、护被,耐磨耐拉伸,抗潮防冻,抵抗各种恶劣气候,可靠耐用。线芯同心度高,绝缘和护套厚度均匀,防止击穿,符合国家3C认证,全力保障用电安全。线芯绝缘标识清晰,便于区分,便于施工识别。符合RoHS 2.0 环保认证。适用于家庭、酒店、城市建设、工程装修、监控供电、音响布线、道闸供电等应用场景。",
+    "unit": "箱",
+    "wholesalePrice": 80,
+    "keywords": [
+      "DS-1RVV3C150/E 200米",
+      "无氧铜芯 PVC材质抗拉耐磨耐用电源线",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1rvv3c150-e-200-404a6d452c.jpg"
+  },
+  {
+    "id": "ds-1ln6utc1-e-305-2d3f41fd48",
+    "category": "service",
+    "model": "DS-1LN6UTC1/E灰色 305米",
+    "name": "六类/0.515±0.01 mm/CMX阻燃/灰色",
+    "specs": "支持千兆以太网信号传输。无氧铜芯,直流电阻小,信号衰减小。采用聚氯乙烯(PVC)护套,耐磨、抗拉强度高,安全有保障。均匀双绞结构,搭配十字骨架,产品性能稳定,有效降低干扰,确保信号传输质量。符合RoHS 2.0 和Reach认证。符合UL CMX阻燃验证认证。",
+    "unit": "箱",
+    "wholesalePrice": 105,
+    "keywords": [
+      "DS-1LN6UTC1/E灰色 305米",
+      "六类/0.515±0.01 mm/CMX阻燃/灰色",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln6utc1-e-305-2d3f41fd48.jpg"
+  },
+  {
+    "id": "ds-1ln5euec0-e-305-cd69eab8a4",
+    "category": "service",
+    "model": "DS-1LN5EUEC0/E 灰色 305米",
+    "name": "常规PVC网线(305米,超五类/六类)",
+    "specs": "支持千兆以太网信号传输。无氧铜芯,直流电阻小,信号衰减小。PVC护套,耐磨、抗拉强度高,保障安全。均匀双绞结构,产品性能稳定,有效降低干扰,确保信号传输质量。符合RoHS 2.0 和Reach认证。",
+    "unit": "箱",
+    "wholesalePrice": 130,
+    "keywords": [
+      "DS-1LN5EUEC0/E 灰色 305米",
+      "常规PVC网线(305米,超五类/六类)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln5euec0-e-305-cd69eab8a4.jpg"
+  },
+  {
+    "id": "ds-1ln5eo-uu-e-3ad3636ca9",
+    "category": "service",
+    "model": "DS-1LN5EO-UU/E",
+    "name": "室外网线(305米,超五类/六类)",
+    "specs": "支持千兆以太网信号传输无氧铜芯,直流电阻小,信号衰减小环保聚乙烯(PE)护套,耐磨、抗拉强度高,防水、抗紫外线辐射,安全稳定均匀双绞结构,产品性能稳定,有效降低干扰,确保信号传输质量符合RoHS 2.0 和Reach认证",
+    "unit": "箱",
+    "wholesalePrice": 155,
+    "keywords": [
+      "DS-1LN5EO-UU/E",
+      "室外网线(305米,超五类/六类)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1ln5eo-uu-e-3ad3636ca9.jpg"
+  },
+  {
+    "id": "ds-1rvv3c100-e-200-645580ca97",
+    "category": "service",
+    "model": "DS-1RVV3C100/E 200米",
+    "name": "无氧铜芯 PVC材质抗拉耐磨耐用电源线",
+    "specs": "无氧铜线芯,电阻低,导电性强,传输损耗低,发热小,更省电。环保绝缘、护被,耐磨耐拉伸,抗潮防冻,抵抗各种恶劣气候,可靠耐用。线芯同心度高,绝缘和护套厚度均匀,防止击穿,符合国家3C认证,全力保障用电安全。线芯绝缘标识清晰,便于区分,便于施工识别。符合RoHS 2.0 环保认证。适用于家庭、酒店、城市建设、工程装修、监控供电、音响布线、道闸供电等应用场景。",
+    "unit": "箱",
+    "wholesalePrice": 180,
+    "keywords": [
+      "DS-1RVV3C100/E 200米",
+      "无氧铜芯 PVC材质抗拉耐磨耐用电源线",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1rvv3c100-e-200-645580ca97.jpg"
+  },
+  {
+    "id": "ds-1m5eua-100-97d2350ab0",
+    "category": "service",
+    "model": "DS-1M5EUA/100个装",
+    "name": "超五/六类镀金水晶头(100个装)",
+    "specs": "支持千兆以太网信号传输内部芯片镀镍,抗氧化,耐插拔,且不生锈内部芯片接触点镀金15um,增强信号传导性能,信号衰减更小,传输更稳定内部芯片采用三叉结构,芯片和线芯接触更稳定接触点电阻小,系统发热更少,使用寿命更长聚碳酸酯(PC)外壳,强度高,耐磨性强,高透明壳体方便穿线符合RoHS 2.0 环保认证产品性能稳定,兼容性强,适用于笔记本、台式机、电视机、路由器、交换机、机顶盒等设备使用",
+    "unit": "盒",
+    "wholesalePrice": 205,
+    "keywords": [
+      "DS-1M5EUA/100个装",
+      "超五/六类镀金水晶头(100个装)",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1m5eua-100-97d2350ab0.jpg"
+  },
+  {
+    "id": "ds-1rvv3c250-e-200-3e65fe923d",
+    "category": "service",
+    "model": "DS-1RVV3C250/E 200米",
+    "name": "无氧铜芯 PVC材质抗拉耐磨耐用电源线",
+    "specs": "无氧铜线芯,电阻低,导电性强,传输损耗低,发热小,更省电。环保绝缘、护被,耐磨耐拉伸,抗潮防冻,抵抗各种恶劣气候,可靠耐用。线芯同心度高,绝缘和护套厚度均匀,防止击穿,符合国家3C认证,全力保障用电安全。线芯绝缘标识清晰,便于区分,便于施工识别。符合RoHS 2.0 环保认证。适用于家庭、酒店、城市建设、工程装修、监控供电、音响布线、道闸供电等应用场景。",
+    "unit": "箱",
+    "wholesalePrice": 230,
+    "keywords": [
+      "DS-1RVV3C250/E 200米",
+      "无氧铜芯 PVC材质抗拉耐磨耐用电源线",
+      "service"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-1rvv3c250-e-200-3e65fe923d.jpg"
+  },
+  {
+    "id": "ds-d5022fq-na-b-883bf7e52d",
+    "category": "cctv",
+    "model": "DS-D5022FQ-NA(B)",
+    "name": "海康威视22寸1080P安防显示器",
+    "specs": "支持1920 × 1080高清显示178°/178°广视角爱眼不闪屏,低蓝光设计HDMI+VGA双接口,丰富连接性和兼容性采用 3D 降噪技术,图像鲜艳明亮,呈现真实细节三边无边框设计,纤薄机身标配底座,标准VESA壁挂孔位,满足不同场景使用需求",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-D5022FQ-NA(B)",
+      "海康威视22寸1080P安防显示器",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-d5022fq-na-b-883bf7e52d.jpg"
+  },
+  {
+    "id": "ds-d5043u3-1v0-5e1cbca269",
+    "category": "cctv",
+    "model": "DS-D5043U3-1V0",
+    "name": "海康威视43寸4K安防显示器",
+    "specs": "支持3840 × 2160高清显示178°/178°广视角爱眼不闪屏,低蓝光设计三边超窄边框,纤薄机身HDMI等多种接口,丰富连接性和兼容性采用 3D 降噪技术,图像鲜艳明亮,呈现真实细节支持软件展频技术可降低 EMI 辐射支持VESA壁挂",
+    "unit": "台",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-D5043U3-1V0",
+      "海康威视43寸4K安防显示器",
+      "cctv"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-d5043u3-1v0-5e1cbca269.jpg"
+  },
+  {
+    "id": "st2000hkvs002-e57feed6b3",
+    "category": "cctv",
+    "model": "ST2000HKVS002/渠道专用",
+    "name": "希捷监控硬盘",
+    "specs": "2TB容量,3.5英寸,SATA3.0接口,5400RPM空气盘, CMR传统磁记录传输速率180MB/s,流畅存储视频有效防止丢帧高级格式(AF)512e扇区技术,保障硬盘扇区4K对齐满足数据严苛的7*24小时运行可靠性、安全性的需求支持3年有限质保服务适用海拔高度范围-305m至3050m",
+    "unit": "个",
+    "wholesalePrice": 150,
+    "keywords": [
+      "ST2000HKVS002/渠道专用",
+      "希捷监控硬盘",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-disk",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/st2000hkvs002-e57feed6b3.jpg"
+  },
+  {
+    "id": "ds-k1t6qt-f72m-b49b51ac0f",
+    "category": "access",
+    "model": "DS-K1T6QT-F72M",
+    "name": "F72系列人脸门禁",
+    "specs": "\t屏幕参数:7英寸LCD触摸显示屏,屏幕比例9:16,屏幕分辨率600*1024;\t摄像头参数:采用宽动态200万双目摄像头,采用星光级图像传感器,无需白光补光灯,在暗光或无光环境下人脸认证效果不受影响;\t识别性能:采用深度学习算法;支持照片、视频防假;1:N人脸认证速度<0.2s,人脸验证准确率≥99%;人脸认证距离>2m;\t存储容量: \t基础型号本地支持1万人脸库、5万张卡,15万条事件记录 \t4G终流型号本地支持2万人脸库,5万张卡,15万条事件记录 \t-T大容量型号本地支持10万人脸库,10万张卡,15万条事件记录\t基础认证:支持人脸、刷卡(IC卡、手机NFC卡、CPU卡序列号和加密内容、身份证卡序列号)、密码认证方式\t扩展认证:可外接身份证尾插实现认证比对;可外接指纹尾插实现指纹识别;可外接二维码尾插实现更灵敏的二维码认证;支持单人多种方式组合认证。\t触发认证模式自定义:可以会根据现场需求设置触发人脸识别的方式,减少非必要触发识别 \t手动触发认证:点击屏幕按键触发人脸识别,支持单次认证和持续认证\t仅抓拍开门:开启后,支持陌生人仅抓拍开门;支持仅抓拍功能启用时间段设置\t多重认证:设备支持本地认证、本地+远程开门认证、本地+超级密码认证三种认证模式。每种模式最大支持20个认证组,每个认证组最多支持128人多重认证(每个认证组支持8个群组,每个群组支持16个人)\t非授权(黑名单)人员核验:支持中心下发非授权人员信息,实现本地非授权人员核验,上报非授权人员认证事件;\t多人识别:开启后,支持最多5人同框识别(开启后部分高级功能不生效)\t计划模板:支持255组计划模板管理,128个周计划,1024个假日计划;支持常开、常闭时段管理;\t口罩/安全帽检测:支持口罩/安全帽特征检测,可配置提醒模式、强制模式,关联门禁控制; \t提醒模式:未戴口罩/安全帽可做身份验证,身份验证通过后提醒佩戴; \t强制模式:未戴口罩/安全帽无法做身份验证,提醒佩戴;\t可视对讲:支持和海康互联APP、室内机、管理机进行可视对讲;支持配置一键呼叫室内机或管理机;支持副门口机或围墙机模式;\t视频预览:支持管理中心远程视频预览,支持接入NVR设备,实现视频监控录像,编码格式支持H.264和H.265; \t4G终身流量型号不支持通过4G做长时视频预览\t主题模式:支持认证模式和广告模式的主题模式; \t认证模式:认证界面显示预览画面,认证时显示认证人员的姓名、工号、人脸图片等信息; \t广告模式:全屏模式下,认证界面全部显示广告内容;分屏模式下,认证界面区分广告区域和认证区域;两种模式均支持标准、屏保、欢迎词播放。 \t对讲模式:认证界面显示快捷操作区域和认证区域。快捷操作区域支持快捷键设置的功能,如呼叫、密码开门、二维码、门铃等,按键更大呼叫体验更佳。\t认证界面可配:认证主界面的“呼叫”、“密码”的按键图标可分别配置是否显示;\t认证结果显示可配:支持认证成功界面的“照片”、“姓名”、“工号”信息可配置是否显示;且支持姓名和工号的脱敏显示\t认证结果语音自定义:集成文字转语音(TTS)和语音合成技术,认证成功和认证失败的语音可以分别配置4个时间段进行自定义播报,同时认证成功的语音可叠加播报姓名;\t信息发布:支持一个日程,两个节目,三种节目类型,支持分时播放不同节目 \t文字类型:支持设置文字节目内容 \t图片类型:图片jpg格式,单个1M以内,最多22张轮播) \t视频类型:视频mp4格式,单个600MB内,该类型素材最多支持3个\t外接安全模块:支持通过经销私有RS485接入门控安全模块,可防止主机被恶意破坏时门锁被打开;\t外接读卡器:支持通过经销私有485和韦根(W26/W34/W27/W35)接口外接1个读卡器;\t读卡器模式:支持经销私有RS485或韦根(W26/W34/W27/W35)接入门禁控制器,一体机作读卡器使用;\t报警功能:设备支持防拆报警、门被外力开起报警、胁迫卡和胁迫密码报警、非授权人员报警等;\t事件上传:在线状态下将设备认证结果实时上传给平台,支持断网续传功能,设备离线状态下产生事件在与平台连接后会重新上传;\t平台管理:支持接入4200进行局域网集中管理,支持接入海康互联、海康云眸平台进行管理,实现云门禁、云访客、云对讲、远程开门等功能 \t终流型号仅支持接入海康互联激活终身流量,接入云眸需自行充值流量\t开放对接:设备支持萤石协议/ISAPI/ISUP5.0三种协议对接,实现门禁访客等业务 \t4G终流型号仅支持互联使用,不支持对接取流\t单机使用:设备可进行本地管理,支持本地注册人脸、查询、设置、管理设备参数等; \t支持手机web及PC端Web操作,可进行人员管理、认证配置。 \t支持启用设备本地考勤,进行班次、考勤规则、假日和排班的管理,同时支持U盘导出考勤报表,包含考勤总报表、考勤记录表、考勤异常表等各项考勤报表; \t本地考勤仅1500人可用,本地考勤开启时,若设备存在人员大于1500人,则会提示当前人员数量超过考勤人员数量上限,请删除人员后重试; \t终流版本不支持本地考勤。",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-K1T6QT-F72M",
+      "F72系列人脸门禁",
+      "access"
+    ],
+    "tags": [
+      "access-face",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k1t6qt-f72m-b49b51ac0f.jpg"
+  },
+  {
+    "id": "ds-k7b-12v5a-cb9dd409a1",
+    "category": "access",
+    "model": "DS-K7B-12V5A",
+    "name": "门禁配套5A电源",
+    "specs": "电源输入:AC90-264V电源输出:DC12V 5A,输出电压可调范围:12-13V支持电锁输出功能,电锁延时输出0-30秒支持开门按钮输入功能支持外接消防联动外壳尺寸:175*60.5*30.4mm外壳材质:黑色PC",
+    "unit": "个",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-K7B-12V5A",
+      "门禁配套5A电源",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k7b-12v5a-cb9dd409a1.jpg"
+  },
+  {
+    "id": "ds-k4h258s-a7005c47bc",
+    "category": "access",
+    "model": "DS-K4H258S",
+    "name": "门禁单双门磁力锁",
+    "specs": "铝型材阳极氧化处理。吸板选用化学电镀使附着力更强,防腐蚀性能更高。断电开锁,满足消防要求;供电时点亮绿灯,无论是否上锁、开锁都是绿灯;",
+    "unit": "把",
+    "wholesalePrice": 375,
+    "keywords": [
+      "DS-K4H258S",
+      "门禁单双门磁力锁",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k4h258s-a7005c47bc.jpg"
+  },
+  {
+    "id": "ds-k4h258d-c24ed601d4",
+    "category": "access",
+    "model": "DS-K4H258D",
+    "name": "门禁单双门磁力锁",
+    "specs": "铝型材阳极氧化处理。吸板选用化学电镀使附着力更强,防腐蚀性能更高。断电开锁,满足消防要求;供电时点亮绿灯,无论是否上锁、开锁都是绿灯;",
+    "unit": "把",
+    "wholesalePrice": 400,
+    "keywords": [
+      "DS-K4H258D",
+      "门禁单双门磁力锁",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k4h258d-c24ed601d4.jpg"
+  },
+  {
+    "id": "ds-kabf72-e-584a4aa57a",
+    "category": "access",
+    "model": "DS-KABF72-E(国内中性)",
+    "name": "F72系列配套嵌入式安装底盒",
+    "specs": "适用于F72全系列(不带尾插)全嵌入式安装底盒、实现墙面门禁一体化效果",
+    "unit": "个",
+    "wholesalePrice": 425,
+    "keywords": [
+      "DS-KABF72-E(国内中性)",
+      "F72系列配套嵌入式安装底盒",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-kabf72-e-584a4aa57a.jpg"
+  },
+  {
+    "id": "ds-k2802-c24d495ceb",
+    "category": "access",
+    "model": "DS-K2802",
+    "name": "门禁控制器 支持单门双门4门",
+    "specs": "32位高速处理器,性能强劲、速度快支持TCP/IP有线网络双通信接口,通讯数据采用特殊加密处理,更安全,无泄密之忧可存储1万笔合法卡,5万笔刷卡记录支持反潜回功能、首卡开门功能、超级卡和超级密码开门、在线升级功能、中心远程开门功能支持读卡器防拆报警、门未关妥报警、门被外力开起报警、开门等待超时报警、胁迫卡和胁迫码报警、黑名单报警、非法卡超次刷卡报警韦根格式支持W26、W34等多种格式,能无缝兼容第三方韦根接口读卡器支持普通卡/残疾人卡/黑名单/来宾卡/胁迫卡/超级卡等多种卡片类型支持NTP校时、手动校时、自动校时功能支持脱机记录保持功能和纪录储存空间不足警告功能具有看门狗设计、防拆设计主机断电后数据可以永久保存",
+    "unit": "台",
+    "wholesalePrice": 450,
+    "keywords": [
+      "DS-K2802",
+      "门禁控制器 支持单门双门4门",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k2802-c24d495ceb.jpg"
+  },
+  {
+    "id": "ds-k2804-088fa19f6e",
+    "category": "access",
+    "model": "DS-K2804",
+    "name": "门禁控制器 支持单门双门4门",
+    "specs": "32位高速处理器,性能强劲、速度快支持TCP/IP有线网络双通信接口,通讯数据采用特殊加密处理,更安全,无泄密之忧可存储1万笔合法卡,5万笔刷卡记录支持反潜回功能、首卡开门功能、超级卡和超级密码开门、在线升级功能、中心远程开门功能支持读卡器防拆报警、门未关妥报警、门被外力开起报警、开门等待超时报警、胁迫卡和胁迫码报警、黑名单报警、非法卡超次刷卡报警韦根格式支持W26、W34等多种格式,能无缝兼容第三方韦根接口读卡器支持普通卡/残疾人卡/黑名单/来宾卡/胁迫卡/超级卡等多种卡片类型支持NTP校时、手动校时、自动校时功能支持脱机记录保持功能和纪录储存空间不足警告功能具有看门狗设计、防拆设计主机断电后数据可以永久保存",
+    "unit": "台",
+    "wholesalePrice": 475,
+    "keywords": [
+      "DS-K2804",
+      "门禁控制器 支持单门双门4门",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k2804-088fa19f6e.jpg"
+  },
+  {
+    "id": "ds-k1t343m-7ab034c1bb",
+    "category": "access",
+    "model": "DS-K1T343M",
+    "name": "343系列人脸门禁一体机",
+    "specs": "设备支持有线联网或WiFi联网(带W型号),双重组网更便捷采用4.3英寸LCD液晶触摸屏,支持本地视频预览,支持实时检测人脸存储容量:本地支持1500 人脸库、3000 张卡、3000 枚指纹(-F 型号)、15 万条事件记录;支持配置呼叫房间号或一键呼叫室内机或管理机;支持和室内机或管理机进行双向对讲;支 持副门口机或围墙机模式;支持手机及PC机WEB端操作配置,可进行人员管理,智能配置,门禁参数等相关设置,方便快捷,无需依附平台软件支持接入海康互联APP , 实现云门禁,云考勤,云对讲,实现一键开门,考勤管理配置应用。设备可进行本地管理,支持本地注册人脸、查询、设置、管理设备参数,本地考勤配置,本地修改管理员密码、M1卡和NFC关闭开启等功能;外接安全模块:支持通过经销私有RS485 接入门控安全模块,防止主机被恶意破坏的情况下,门锁不被 打开;读卡器模式:支持通过经销私有RS485 或韦根(W26/W34/W27/W35)接入门禁控制器,作为读卡器模式 使用;支持人脸、刷卡(Mifare 卡/IC 卡、手机NFC 卡、CPU 卡序列号、身份证卡序列号)、密码、二维码、人脸+密码、人脸+刷卡、刷卡+密码、人脸或刷卡的认证方式认证结果语音自定义:集成文字转语音(TTS)和语音合成技术,认证成功和认证失败的语音可以分别 配置4 个时间段进行自定义播报,同时认证成功的语音可叠加播报姓名;主题模式:支持待机广告模式、简洁模式主题模式;仅室内使用",
+    "unit": "台",
+    "wholesalePrice": 500,
+    "keywords": [
+      "DS-K1T343M",
+      "343系列人脸门禁一体机",
+      "access"
+    ],
+    "tags": [
+      "access-face",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k1t343m-7ab034c1bb.jpg"
+  },
+  {
+    "id": "ds-k1f180a-d8e-54b13bde2e",
+    "category": "access",
+    "model": "DS-K1F180A-D8E",
+    "name": "门禁发卡器",
+    "specs": "符合ISO 14443 A、ISO 7816标准,读卡频率13.56MHZ和125KHZ,可识别Mifare 1卡、ID(EM)卡,CPU卡序号,不支持身份证通过USB 2.0接口与PC通讯,具有免驱动技术,即插即用发卡过程数据采用高等级加密算法,严格保障数据通信安全完善的开发接口,提供通用接口函数库,可支持多种操作系统和语言开发平台支持在线升级功能,可在线更新设备程序",
+    "unit": "台",
+    "wholesalePrice": 300,
+    "keywords": [
+      "DS-K1F180A-D8E",
+      "门禁发卡器",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k1f180a-d8e-54b13bde2e.jpg"
+  },
+  {
+    "id": "ds-k4dc804e-8364a5d58c",
+    "category": "access",
+    "model": "DS-K4DC804E",
+    "name": "804系列液压闭门器",
+    "specs": "适装门重:60-85KG      适装门宽 ≤ 1100mm闭门力量:EN4      开门角度 ≤ 180°使用寿命:10万次   适用环境温度范围:-10°C---50°C关门调速:两段调速;锁门速度:0°--15°范围内可调;闭门速度:15°--180°范围内可调。建议闭门速度在180°至15°时略快,在15°至0°时放慢,以门扇充分关闭为准。防止关门速度过快导致门扇与门框发生撞击。",
+    "unit": "台",
+    "wholesalePrice": 325,
+    "keywords": [
+      "DS-K4DC804E",
+      "804系列液压闭门器",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k4dc804e-8364a5d58c.jpg"
+  },
+  {
+    "id": "ds-khj320-a1-4c13a41e04",
+    "category": "access",
+    "model": "DS-KHJ320-A1",
+    "name": "320系列7寸室内机(带WiFi)",
+    "specs": "7寸全数字室内机室内机与单元门口机、室内机与中心管理机之间可双向对讲,室内机在查看门口机时可发起对讲支持室内机之间的户户语音对讲与户内语音对讲支持实时查看权限范围内的公共摄像头图像支持接收中心下发的图文信息,信息有分类处理支持自动应答与免打扰功能支持室内机呼梯到对应楼层支持门口机呼叫时留言支持用户自定义开门密码、胁迫密码设置设备支持报警接入功能(8路有线防区接入),任一防区可作为叮咚门铃功能使用",
+    "unit": "台",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-KHJ320-A1",
+      "320系列7寸室内机(带WiFi)",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-khj320-a1-4c13a41e04.jpg"
+  },
+  {
+    "id": "hst-af9000-b8d4f46762",
+    "category": "access",
+    "model": "HST-AF9000",
+    "name": "卡片发卡器",
+    "specs": "\t符合ISO 14443 A/B、ISO 7816标准,读卡频率13.56MHZ和125KHZ,可识别Mifare卡、普通CPU卡序列号、ID(EM)卡\t通过USB 2.0接口与PC通讯,具有免驱动技术,即插即用\t发卡过程数据采用高等级加密算法,严格保障数据通信安全\t完善的开发接口,提供通用接口函数库,可支持多种操作系统和语言开发平台\t支持在线升级功能,可在线更新设备程序",
+    "unit": "台",
+    "wholesalePrice": 375,
+    "keywords": [
+      "HST-AF9000",
+      "卡片发卡器",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/hst-af9000-b8d4f46762.jpg"
+  },
+  {
+    "id": "ds-kabj320-tb-jx-e5df69ae05",
+    "category": "access",
+    "model": "DS-KABJ320-TB/JX",
+    "name": "320系列室内机配件(桌面)",
+    "specs": "支持DS-KH6320/6330/8520/8350系列与DS-KH8300-CL且包含室内机防区配线;支架侧尺寸:110mm*95mm;挂板侧尺寸:110mm*101mm;",
+    "unit": "台",
+    "wholesalePrice": 400,
+    "keywords": [
+      "DS-KABJ320-TB/JX",
+      "320系列室内机配件(桌面)",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-kabj320-tb-jx-e5df69ae05.jpg"
+  },
+  {
+    "id": "ds-k3b300l-m-pa-l-23ed382225",
+    "category": "access",
+    "model": "DS-K3B300L-M/Pa/L",
+    "name": "300系列摆闸(不含摆臂)",
+    "specs": "外设选配:设备支持选配权限板、明眸、读卡器、二维码等多种外设,实现多样化的认证方式通行模式:设备支持进出方向通行状态(受控、常开、常闭、感应、无障碍)的灵活配置交叉通行:一方通行后在未关门前对向认证通过,门翼保持不动,由对向人员通行结束门翼再关闭;管控模式:设备可根据实际管控需求设置警戒模式与宽松模式,默认为宽松模式;自动复位:设备具有自动复位功能,开门后在规定的时间内未通行,系统将自动取消用户的本次通行的权限,可设定通行时间;记忆模式:设备支持记忆模式,可实现连续快速通行;消防联动:设备具有消防联动接口,当消防信号触发时,门翼自动打开,快速引导人员疏散;断电通行:设备可选配超级电容,断电时门翼自动打开,人员可自由通行,防止恐慌; 远程控制:设备可选配遥控器支持远程控制;遥控器支持一对多,一个遥控器同时控制最多6个通道,空旷条件下遥控距离不低于30m;机械防夹:设备具备防夹功能,在门翼复位的过程中遇阻时电机自动停止工作,防止人员受伤;红外防夹:设备具备红外防夹功能,在门翼复位的过程中检测到红外触发时电机自动停止工作,防止人员受伤;防冲撞:设备具备防冲撞功能,在没有接收到开门信号时,若受到不超过40N•m的冲击力,门翼保持锁止状态;人数统计:设备支持人数统计功能配置,可实时获取设备进出方向总人数; 人机互动:在不同的通行状态下,设备不同的灯光呈现不同的状态进行区分灯效显示:无门翼灯;闸机指示灯绿红双色亮度可以自定义调节,符合环境要求;语音控制:标配仅播报固定声音,设备支持语音播报各类异常通行事件如尾随、反向通行、翻越等;配置权限板时具备文字转语音(TTS)和语音合成技术;",
+    "unit": "台",
+    "wholesalePrice": 425,
+    "keywords": [
+      "DS-K3B300L-M/Pa/L",
+      "300系列摆闸(不含摆臂)",
+      "access"
+    ],
+    "tags": [
+      "access-swing",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b300l-m-pa-l-23ed382225.jpg"
+  },
+  {
+    "id": "ds-k3b300l-l-pa-4262a1ef6c",
+    "category": "access",
+    "model": "DS-K3B300L-L/Pa",
+    "name": "300系列摆闸(不含摆臂)",
+    "specs": "外设选配:设备支持选配权限板、明眸、读卡器、二维码等多种外设,实现多样化的认证方式通行模式:设备支持进出方向通行状态(受控、常开、常闭、感应、无障碍)的灵活配置交叉通行:一方通行后在未关门前对向认证通过,门翼保持不动,由对向人员通行结束门翼再关闭;管控模式:设备可根据实际管控需求设置警戒模式与宽松模式,默认为宽松模式;自动复位:设备具有自动复位功能,开门后在规定的时间内未通行,系统将自动取消用户的本次通行的权限,可设定通行时间;记忆模式:设备支持记忆模式,可实现连续快速通行;消防联动:设备具有消防联动接口,当消防信号触发时,门翼自动打开,快速引导人员疏散;断电通行:设备可选配超级电容,断电时门翼自动打开,人员可自由通行,防止恐慌; 远程控制:设备可选配遥控器支持远程控制;遥控器支持一对多,一个遥控器同时控制最多6个通道,空旷条件下遥控距离不低于30m;机械防夹:设备具备防夹功能,在门翼复位的过程中遇阻时电机自动停止工作,防止人员受伤;红外防夹:设备具备红外防夹功能,在门翼复位的过程中检测到红外触发时电机自动停止工作,防止人员受伤;防冲撞:设备具备防冲撞功能,在没有接收到开门信号时,若受到不超过40N•m的冲击力,门翼保持锁止状态;人数统计:设备支持人数统计功能配置,可实时获取设备进出方向总人数; 人机互动:在不同的通行状态下,设备不同的灯光呈现不同的状态进行区分灯效显示:无门翼灯;闸机指示灯绿红双色亮度可以自定义调节,符合环境要求;语音控制:标配仅播报固定声音,设备支持语音播报各类异常通行事件如尾随、反向通行、翻越等;配置权限板时具备文字转语音(TTS)和语音合成技术;",
+    "unit": "台",
+    "wholesalePrice": 450,
+    "keywords": [
+      "DS-K3B300L-L/Pa",
+      "300系列摆闸(不含摆臂)",
+      "access"
+    ],
+    "tags": [
+      "access-swing",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b300l-l-pa-4262a1ef6c.jpg"
+  },
+  {
+    "id": "ds-k3b300l-l-pa-l-956fba117c",
+    "category": "access",
+    "model": "DS-K3B300L-L/Pa/L",
+    "name": "300系列摆闸(不含摆臂)",
+    "specs": "外设选配:设备支持选配权限板、明眸、读卡器、二维码等多种外设,实现多样化的认证方式通行模式:设备支持进出方向通行状态(受控、常开、常闭、感应、无障碍)的灵活配置交叉通行:一方通行后在未关门前对向认证通过,门翼保持不动,由对向人员通行结束门翼再关闭;管控模式:设备可根据实际管控需求设置警戒模式与宽松模式,默认为宽松模式;自动复位:设备具有自动复位功能,开门后在规定的时间内未通行,系统将自动取消用户的本次通行的权限,可设定通行时间;记忆模式:设备支持记忆模式,可实现连续快速通行;消防联动:设备具有消防联动接口,当消防信号触发时,门翼自动打开,快速引导人员疏散;断电通行:设备可选配超级电容,断电时门翼自动打开,人员可自由通行,防止恐慌; 远程控制:设备可选配遥控器支持远程控制;遥控器支持一对多,一个遥控器同时控制最多6个通道,空旷条件下遥控距离不低于30m;机械防夹:设备具备防夹功能,在门翼复位的过程中遇阻时电机自动停止工作,防止人员受伤;红外防夹:设备具备红外防夹功能,在门翼复位的过程中检测到红外触发时电机自动停止工作,防止人员受伤;防冲撞:设备具备防冲撞功能,在没有接收到开门信号时,若受到不超过40N•m的冲击力,门翼保持锁止状态;人数统计:设备支持人数统计功能配置,可实时获取设备进出方向总人数; 人机互动:在不同的通行状态下,设备不同的灯光呈现不同的状态进行区分灯效显示:无门翼灯;闸机指示灯绿红双色亮度可以自定义调节,符合环境要求;语音控制:标配仅播报固定声音,设备支持语音播报各类异常通行事件如尾随、反向通行、翻越等;配置权限板时具备文字转语音(TTS)和语音合成技术;",
+    "unit": "台",
+    "wholesalePrice": 475,
+    "keywords": [
+      "DS-K3B300L-L/Pa/L",
+      "300系列摆闸(不含摆臂)",
+      "access"
+    ],
+    "tags": [
+      "access-swing",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b300l-l-pa-l-956fba117c.jpg"
+  },
+  {
+    "id": "ds-k3b300l-r-pa-2c49ddebe6",
+    "category": "access",
+    "model": "DS-K3B300L-R/Pa",
+    "name": "300系列摆闸(不含摆臂)",
+    "specs": "外设选配:设备支持选配权限板、明眸、读卡器、二维码等多种外设,实现多样化的认证方式通行模式:设备支持进出方向通行状态(受控、常开、常闭、感应、无障碍)的灵活配置交叉通行:一方通行后在未关门前对向认证通过,门翼保持不动,由对向人员通行结束门翼再关闭;管控模式:设备可根据实际管控需求设置警戒模式与宽松模式,默认为宽松模式;自动复位:设备具有自动复位功能,开门后在规定的时间内未通行,系统将自动取消用户的本次通行的权限,可设定通行时间;记忆模式:设备支持记忆模式,可实现连续快速通行;消防联动:设备具有消防联动接口,当消防信号触发时,门翼自动打开,快速引导人员疏散;断电通行:设备可选配超级电容,断电时门翼自动打开,人员可自由通行,防止恐慌; 远程控制:设备可选配遥控器支持远程控制;遥控器支持一对多,一个遥控器同时控制最多6个通道,空旷条件下遥控距离不低于30m;机械防夹:设备具备防夹功能,在门翼复位的过程中遇阻时电机自动停止工作,防止人员受伤;红外防夹:设备具备红外防夹功能,在门翼复位的过程中检测到红外触发时电机自动停止工作,防止人员受伤;防冲撞:设备具备防冲撞功能,在没有接收到开门信号时,若受到不超过40N•m的冲击力,门翼保持锁止状态;人数统计:设备支持人数统计功能配置,可实时获取设备进出方向总人数; 人机互动:在不同的通行状态下,设备不同的灯光呈现不同的状态进行区分灯效显示:无门翼灯;闸机指示灯绿红双色亮度可以自定义调节,符合环境要求;语音控制:标配仅播报固定声音,设备支持语音播报各类异常通行事件如尾随、反向通行、翻越等;配置权限板时具备文字转语音(TTS)和语音合成技术;",
+    "unit": "台",
+    "wholesalePrice": 500,
+    "keywords": [
+      "DS-K3B300L-R/Pa",
+      "300系列摆闸(不含摆臂)",
+      "access"
+    ],
+    "tags": [
+      "access-swing",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b300l-r-pa-2c49ddebe6.jpg"
+  },
+  {
+    "id": "ds-k3b300l-r-pa-l-8610c751db",
+    "category": "access",
+    "model": "DS-K3B300L-R/Pa/L",
+    "name": "300系列摆闸(不含摆臂)",
+    "specs": "外设选配:设备支持选配权限板、明眸、读卡器、二维码等多种外设,实现多样化的认证方式通行模式:设备支持进出方向通行状态(受控、常开、常闭、感应、无障碍)的灵活配置交叉通行:一方通行后在未关门前对向认证通过,门翼保持不动,由对向人员通行结束门翼再关闭;管控模式:设备可根据实际管控需求设置警戒模式与宽松模式,默认为宽松模式;自动复位:设备具有自动复位功能,开门后在规定的时间内未通行,系统将自动取消用户的本次通行的权限,可设定通行时间;记忆模式:设备支持记忆模式,可实现连续快速通行;消防联动:设备具有消防联动接口,当消防信号触发时,门翼自动打开,快速引导人员疏散;断电通行:设备可选配超级电容,断电时门翼自动打开,人员可自由通行,防止恐慌; 远程控制:设备可选配遥控器支持远程控制;遥控器支持一对多,一个遥控器同时控制最多6个通道,空旷条件下遥控距离不低于30m;机械防夹:设备具备防夹功能,在门翼复位的过程中遇阻时电机自动停止工作,防止人员受伤;红外防夹:设备具备红外防夹功能,在门翼复位的过程中检测到红外触发时电机自动停止工作,防止人员受伤;防冲撞:设备具备防冲撞功能,在没有接收到开门信号时,若受到不超过40N•m的冲击力,门翼保持锁止状态;人数统计:设备支持人数统计功能配置,可实时获取设备进出方向总人数; 人机互动:在不同的通行状态下,设备不同的灯光呈现不同的状态进行区分灯效显示:无门翼灯;闸机指示灯绿红双色亮度可以自定义调节,符合环境要求;语音控制:标配仅播报固定声音,设备支持语音播报各类异常通行事件如尾随、反向通行、翻越等;配置权限板时具备文字转语音(TTS)和语音合成技术;",
+    "unit": "台",
+    "wholesalePrice": 300,
+    "keywords": [
+      "DS-K3B300L-R/Pa/L",
+      "300系列摆闸(不含摆臂)",
+      "access"
+    ],
+    "tags": [
+      "access-swing",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b300l-r-pa-l-8610c751db.jpg"
+  },
+  {
+    "id": "sku-1c40cc9b5f",
+    "category": "access",
+    "model": "经济款通道遥控套装",
+    "name": "323S系列人员通道遥控器",
+    "specs": "支持一对一和一对多对码模式,默认为一对一模式,模式切换时需打开接收设备后壳进行操作遥控器包含4个按键(自上而下顺序):进开门、关门、出开门、常开(具体丝印参考实物)进开门,出开门为点动信号,过完人后闸机自动关闭;点击常开按钮,闸门会一直常开,按关门按钮后关闭;当遥控器电量较低时,按下按键时指示灯会闪烁二次做为提醒遥控器包含金属挂钩,方便悬挂管理",
+    "unit": "个",
+    "wholesalePrice": 325,
+    "keywords": [
+      "经济款通道遥控套装",
+      "323S系列人员通道遥控器",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/sku-1c40cc9b5f.jpg"
+  },
+  {
+    "id": "ds-k3b3x0l-dp65-2-9e3a369742",
+    "category": "access",
+    "model": "DS-K3B3X0L-Dp65/2",
+    "name": "3X0系列配套摆臂(亚克力)",
+    "specs": "不包含门翼固定螺钉(随整机发货)门翼边缘有导角不割手",
+    "unit": "对",
+    "wholesalePrice": 350,
+    "keywords": [
+      "DS-K3B3X0L-Dp65/2",
+      "3X0系列配套摆臂(亚克力)",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b3x0l-dp65-2-9e3a369742.jpg"
+  },
+  {
+    "id": "ds-k3b3x0l-dp65-2-l-babf851d7f",
+    "category": "access",
+    "model": "DS-K3B3X0L-Dp65/2/L",
+    "name": "DS-K3B31\\2\\3\\40系列通用摆臂(亚克力)",
+    "specs": "不包含门翼固定螺钉(随整机发货)门翼边缘F无导角门翼保护膜为原生膜,可能存在加工中产生的划痕,门翼安装后把保护膜撕除即可",
+    "unit": "对",
+    "wholesalePrice": 375,
+    "keywords": [
+      "DS-K3B3X0L-Dp65/2/L",
+      "DS-K3B31\\2\\3\\40系列通用摆臂(亚克力)",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b3x0l-dp65-2-l-babf851d7f.jpg"
+  },
+  {
+    "id": "ds-k3b3x0l-dp75-2-l-7aa18b3581",
+    "category": "access",
+    "model": "DS-K3B3X0L-Dp75/2/L",
+    "name": "DS-K3B31\\2\\3\\40系列通用摆臂(亚克力)",
+    "specs": "不包含门翼固定螺钉(随整机发货)门翼边缘F无导角门翼保护膜为原生膜,可能存在加工中产生的划痕,门翼安装后把保护膜撕除即可",
+    "unit": "对",
+    "wholesalePrice": 400,
+    "keywords": [
+      "DS-K3B3X0L-Dp75/2/L",
+      "DS-K3B31\\2\\3\\40系列通用摆臂(亚克力)",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3b3x0l-dp75-2-l-7aa18b3581.jpg"
+  },
+  {
+    "id": "ds-k3m240-k3y300l-5d8180f099",
+    "category": "access",
+    "model": "DS-K3M240-K3Y300L权限板套件",
+    "name": "300系列翼闸配套权限板(新)",
+    "specs": "套件内包含权限控制板、外壳及相关配套线缆,需要现场根据安装视频进行对应操作来保障设备正常运行套件安装后可支持读卡器、二维码等外设",
+    "unit": "个",
+    "wholesalePrice": 425,
+    "keywords": [
+      "DS-K3M240-K3Y300L权限板套件",
+      "300系列翼闸配套权限板(新)",
+      "access"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-k3m240-k3y300l-5d8180f099.jpg"
+  },
+  {
+    "id": "ds-tmg03a-f9ecd7a267",
+    "category": "barrier",
+    "model": "DS-TMG03A(防砸)",
+    "name": "道闸雷达(触发/防砸)",
+    "specs": "采用79GHz MMIC技术,分辨率更高,检测更稳定;雷达检测距离可调,检测宽度可调,操作方便,通用性强;无需学习背景,适应更多复杂现场环境;提供RS485串口或者蓝牙通讯功能,蓝牙版本配备手机APP,可对雷达进行在线调试、固件升级,操作更方便;安装与维护方便,所需人力少,工时短。采用先进的信号处理技术,可稳定检测到行人和车辆,有效防止“砸车、砸人”事故的发生。采用LED灯指示雷达工作状态,状态更直观。自动记录雷达的配置参数,断电重启后可恢复至之前的工作状态;环境适应性强,检测性能不受电磁干扰、光照、灰尘、雨雪等外界环境影响。产品适用于广告杆、栅栏杆、直杆等多种杆型;",
+    "unit": "个",
+    "wholesalePrice": 1950,
+    "keywords": [
+      "DS-TMG03A(防砸)",
+      "道闸雷达(触发/防砸)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-radar",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg03a-f9ecd7a267.jpg"
+  },
+  {
+    "id": "ds-tmg320-sl-2-6-4-a9699bde95",
+    "category": "barrier",
+    "model": "DS-TMG320-SL(2.6-4米伸缩杆)",
+    "name": "TMG320伸缩杆道闸-4米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式)控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米杆最快2.4秒【可通过杆长配置速度】;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统,支持RS485接口[支持MODBUS协议];接线简单,无需布线及配线;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护; 注:默认出货标配2个遥控器",
+    "unit": "台",
+    "wholesalePrice": 1975,
+    "keywords": [
+      "DS-TMG320-SL(2.6-4米伸缩杆)",
+      "TMG320伸缩杆道闸-4米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg320-sl-2-6-4-a9699bde95.jpg"
+  },
+  {
+    "id": "ds-tmg320-sl-4-63c183a6e0",
+    "category": "barrier",
+    "model": "DS-TMG320-SL(4米直杆)",
+    "name": "TMG320直杆道闸-4米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式)控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米杆最快2.4秒【可通过杆长配置速度】;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统,支持RS485接口[支持MODBUS协议];接线简单,无需布线及配线;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护; 注:默认出货标配2个遥控器",
+    "unit": "台",
+    "wholesalePrice": 2000,
+    "keywords": [
+      "DS-TMG320-SL(4米直杆)",
+      "TMG320直杆道闸-4米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg320-sl-4-63c183a6e0.jpg"
+  },
+  {
+    "id": "ds-tpe003-e18a512f5e",
+    "category": "barrier",
+    "model": "DS-TPE003",
+    "name": "出入口控制终端(加密狗)",
+    "specs": "可对普通PC授权PMS管理软件",
+    "unit": "个",
+    "wholesalePrice": 1800,
+    "keywords": [
+      "DS-TPE003",
+      "出入口控制终端(加密狗)",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tpe003-e18a512f5e.jpg"
+  },
+  {
+    "id": "ds-tmc3a0-e-1e1e30dde1",
+    "category": "barrier",
+    "model": "DS-TMC3A0-E",
+    "name": "DS-TMC3A0-E",
+    "specs": "集成度高:集摄像机、护罩、LED补光灯、镜头、电源适配器,LED显示屏,语音播报于一体,,有效节省施工布线成本调试方便:采用3.1-6mm电动变焦镜头,支持软件自动调焦,调试更加方便,场景适应性更广接口丰富:丰富的控制接口,可直接控制道闸开/关,支持外接报警设备、LED显示屏、音频输入输出等识别车牌种类多:能够识别民用车牌(除5小车辆),新能源车牌,警用车牌,2012式武警车牌等智能识别算法:深度智能识别算法,支持8种车型,11种车身颜色,220种车标,3000种子品牌等特征识别授权名单控制:可选配TF卡,支持授权名单的导入及对比,可直接联动道闸开闸,支持脱机运行多种触发模式:支持线圈触发、视频触发等多种触发模式;捕获率高,纯视频识别,纯视频抓拍时可捕获无车牌,捕获率99.5%以上防跟车模式:对于连续过车的场景,可实现跟车不落杆,有效解决拥堵问题双灯一体化:内置红外白光一体化灯珠,有效满足不同的场景需求",
+    "unit": "台",
+    "wholesalePrice": 1825,
+    "keywords": [
+      "DS-TMC3A0-E",
+      "DS-TMC3A0-E",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmc3a0-e-1e1e30dde1.jpg"
+  },
+  {
+    "id": "hikparking-op-cloud-smb-adv-6bd457203b",
+    "category": "barrier",
+    "model": "HikParking OP Cloud SMB Adv场库停车云服务经销高级版",
+    "name": "海康云停(8630 v2.0)",
+    "specs": "海康云停-场库停车云服务(标准版)提供以下功能模块:\n1、设备接入能力:支持抓拍机直连接入、终端接入(包括皓视通设备)、三方设备对接等。(三方抓拍机:臻识、华夏、信路通、芊熠(1月上线),三方控制卡:科发、方控) 2、图片存储:过车图片云端存储赠送14天时长,需长时云端存储的单独下单图片云存储服务,终端接入的本地存储不受云端存储时间限制。逃费记录图片云端永久存储。3、过车记录存储:云端永久存储。4、平台功能:(1)运营管理:在线支付(默认使用聚合支付)、车场管理、包期车、一户多车、黑白名单、优惠券、商家余额;(2)财务管理:财务审核、账单流水、财务报表、账户流水、提现记录、手续费开票、电子发票服务(需单独下单发票服务);(3)运维管理:设备资产、设备在线状态、离线报警;(4)远程运维:通过web端、APP端远程跳转终端、抓拍机配置页面,进行业务参数配置;(5)收入分账:支持将停车收费、包月收入、优惠券销售收入实时分成到多个账户;(6)远程控制:支持远程开关闸、主动喊话、车道实时预览(限制5分钟);(7)远程值守能力:用于现场车主在出入车异常时,通过出入口设备呼叫到远程中心;\n海康云停-场库停车云服务(高级版)在基础版功能上,增加如下功能模块:1、特殊车辆管理(1)群组车,将指定车辆名单划分群组,针对群组设置指定的收费规则及放行规则;(2)重点车辆入场提醒,指定名单车辆入场时通知提醒指定人员;(3)长时停放提醒:支持配置长时停放时长,对超过停放时长的在停车辆弹窗提示;2、电子发票线下开票:提供车主小程序申请开票,车场线下开票后上传平台发送车主;3、车场引流(1)地图引流,可以将车场同步到地图平台,帮助车场提高曝光;(2)会员优惠,支持对会员车辆配置优惠活动,设置每日或每月优惠金额;",
+    "unit": "路",
+    "wholesalePrice": 1850,
+    "keywords": [
+      "HikParking OP Cloud SMB Adv场库停车云服务经销高级版",
+      "海康云停(8630 v2.0)",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/hikparking-op-cloud-smb-adv-6bd457203b.jpg"
+  },
+  {
+    "id": "ds-tmg320-sr-2-6-4-48c0ba6696",
+    "category": "barrier",
+    "model": "DS-TMG320-SR(2.6-4米伸缩杆)",
+    "name": "TMG320伸缩杆道闸-4米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式)控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米杆最快2.4秒【可通过杆长配置速度】;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统,支持RS485接口[支持MODBUS协议];接线简单,无需布线及配线;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护; 注:默认出货标配2个遥控器",
+    "unit": "台",
+    "wholesalePrice": 1875,
+    "keywords": [
+      "DS-TMG320-SR(2.6-4米伸缩杆)",
+      "TMG320伸缩杆道闸-4米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg320-sr-2-6-4-48c0ba6696.jpg"
+  },
+  {
+    "id": "ds-tmg320-sl-3-84e652e069",
+    "category": "barrier",
+    "model": "DS-TMG320-SL(3米直杆)",
+    "name": "TMG320直杆道闸-3米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式)控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米杆最快2.4秒【可通过杆长配置速度】;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统,支持RS485接口[支持MODBUS协议];接线简单,无需布线及配线;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护; 注:默认出货标配2个遥控器",
+    "unit": "台",
+    "wholesalePrice": 1900,
+    "keywords": [
+      "DS-TMG320-SL(3米直杆)",
+      "TMG320直杆道闸-3米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg320-sl-3-84e652e069.jpg"
+  },
+  {
+    "id": "ds-tmg323-sl-4-0345972ee3",
+    "category": "barrier",
+    "model": "DS-TMG323-SL(4米栅栏)",
+    "name": "TMG323栅栏道闸-4米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式);控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米栅栏最快3.5秒;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;默认出货标配2个遥控器主杆壁厚1.1-1.2mm【带横向加强筋】,竖杆间隙300mm设计,减小横风阻力提升抗风力RS485接口:支持远程运维【道闸,相机,雷达485连接】 ,MODBUS协议【三方控制道闸,协议资料下载内】栅栏杆最外支撑脚(带缓冲30CM可调,安装须着地;海边,大西北等场景对地挖洞可提升抗风能力)机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护;",
+    "unit": "台",
+    "wholesalePrice": 1925,
+    "keywords": [
+      "DS-TMG323-SL(4米栅栏)",
+      "TMG323栅栏道闸-4米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg323-sl-4-0345972ee3.jpg"
+  },
+  {
+    "id": "ds-tmg320-sr-3-2519559a41",
+    "category": "barrier",
+    "model": "DS-TMG320-SR(3米直杆)",
+    "name": "TMG320直杆道闸-3米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式)控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米杆最快2.4秒【可通过杆长配置速度】;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统,支持RS485接口[支持MODBUS协议];接线简单,无需布线及配线;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护; 注:默认出货标配2个遥控器",
+    "unit": "台",
+    "wholesalePrice": 1950,
+    "keywords": [
+      "DS-TMG320-SR(3米直杆)",
+      "TMG320直杆道闸-3米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg320-sr-3-2519559a41.jpg"
+  },
+  {
+    "id": "ds-tmg4ag-sl-4-2-47b7f16330",
+    "category": "barrier",
+    "model": "DS-TMG4AG-SL(4.2米)(电动)",
+    "name": "广告道闸(电动版)",
+    "specs": "数码管显示,内容丰富;采用正弦机构设计,选用免维护轴承,保证机件磨损小;接线简单,无需布线及配线;无线摇控功能(433MHZ遥控器);具备多种接口,您可接入红外线、地感及收费系统;叶片轴承电动传动翻转,关到位可控制翻转叶片(大风天气),提升抗风能力编码器定位方式,定位精确,反应迅速,调试简便;栅栏转页可做广告画面,箱体门也可做广告画面配手摇柄,停电或故障时,实现手动开启/关闭闸杆;机器防撞能力强,车撞栏杆机器不会损坏;三个按键分别控制起杆、落杆和停止;定时器控制灯光启闭,无需人工干预灯光启闭栅栏杆下方带软胶条及压力波,具防砸功能;带灯光设计,广告画面效应不受时间和安装场合限制;延时自动关门,配合地感或红外等外接保护装置,实现无人值守;机箱壁厚1.5mm,配2根压条现场施工安装方便【安装图查看照片,对开场景可以左右移动机箱解决中间间隙问题】现场确定通道宽度的场景,可ZTA直接备注:总杆长X.X米【减少现场截杆,精度0.1米(一个叶片的宽度)】",
+    "unit": "台",
+    "wholesalePrice": 1975,
+    "keywords": [
+      "DS-TMG4AG-SL(4.2米)(电动)",
+      "广告道闸(电动版)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg4ag-sl-4-2-47b7f16330.jpg"
+  },
+  {
+    "id": "ds-tmg001-7-logo-3-7c3198acfc",
+    "category": "barrier",
+    "model": "DS-TMG001-7(LOGO)(3米单色灯条杆)(海康标)",
+    "name": "320系列道闸配套带灯条直杆",
+    "specs": "直杆主要使用出入口场合,通过配合道闸主机实现杆子的抬起和降落,保障车辆的安全通行管理",
+    "unit": "根",
+    "wholesalePrice": 2000,
+    "keywords": [
+      "DS-TMG001-7(LOGO)(3米单色灯条杆)(海康标)",
+      "320系列道闸配套带灯条直杆",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg001-7-logo-3-7c3198acfc.jpg"
+  },
+  {
+    "id": "l1300-r117-dark-grey-d14581f88c",
+    "category": "barrier",
+    "model": "停车辅助-立柱L1300-R117(橘纹绿)(dark grey)",
+    "name": "DS-TCG3A5-E | TCG2A5-E",
+    "specs": "DS-TCG2A5系列出入口补光抓拍一体机是由防护罩、镜头、摄像机、补光灯及电源组成。设备采用高清晰逐行扫描CMOS,具有清晰 度高、星光级低照度、帧率高、色彩还原度好等特点;支持H265编码,节省存储空间;采用先进的深度学习智能算法,实现视频检测抓拍,支持车牌、车型、车标、子品牌、车身颜色、无牌车检测、防跟车模式。产品广泛应用于小区、商场、学校、医院、机场、车站、加油站、4S店、政府大院等出入口场景的车辆抓拍和识别。\nl&nbsp; 高清晰:200万像素高清摄像机,最大分辨率可达1920*1200,帧率高达25fps;\nl&nbsp; 低照度效果:1/2.7&rdquo;逐行扫描CMOS,成像效果好,彩色0.004Lux,黑白0.002Lux低照度监控效果,夜间看的更清;\nl&nbsp; 双灯一体化:内置红外白光一体化灯珠,有效满足不同的场景需求\nl&nbsp; 集成度高:集摄像机、护罩、LED补光灯、镜头、电源适配器于一体,有效节省施工布线成本;\nl&nbsp; 调试方便:采用3.1-6mm电动变焦镜头,支持软件自动调焦,调试更加方便,场景适应性更广;\nl&nbsp; 接口丰富:丰富的控制接口,可直接控制道闸开/关,支持外接报警设备、LED显示屏、音频输入输出等;\nl&nbsp; 识别车牌种类多:能够识别民用车牌(除5小车辆),新能源车牌,警用车牌,2012式新军用车牌,2012式武警车牌等;\nl&nbsp; 智能识别算法:深度智能识别算法,支持250种车标,3000种子品牌,13种车型,11种车身颜色识别等车辆特征识别,识别率90%以上\nl&nbsp; 黑白名单控制:可选配TF卡,支持黑、白名单的导入及对比,可直接联动道闸开闸,支持脱机运行;\nl&nbsp; 多种触发模式:支持线圈触发、视频触发等多种触发模式;捕获率高,纯视频识别,纯视频抓拍时可捕获无车牌,捕获率99.5%以上\nl&nbsp; 防跟车模式:对于连续过车的场景,可实现跟车不落杆,有效解决拥堵问题;",
+    "unit": "根",
+    "wholesalePrice": 1800,
+    "keywords": [
+      "停车辅助-立柱L1300-R117(橘纹绿)(dark grey)",
+      "DS-TCG3A5-E | TCG2A5-E",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-column",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/l1300-r117-dark-grey-d14581f88c.jpg"
+  },
+  {
+    "id": "60mm-d976747d19",
+    "category": "barrier",
+    "model": "立柱底座-φ60mm(橘纹绿)",
+    "name": "DS-TCG3A5-E | TCG2A5-E",
+    "specs": "DS-TCG2A5系列出入口补光抓拍一体机是由防护罩、镜头、摄像机、补光灯及电源组成。设备采用高清晰逐行扫描CMOS,具有清晰 度高、星光级低照度、帧率高、色彩还原度好等特点;支持H265编码,节省存储空间;采用先进的深度学习智能算法,实现视频检测抓拍,支持车牌、车型、车标、子品牌、车身颜色、无牌车检测、防跟车模式。产品广泛应用于小区、商场、学校、医院、机场、车站、加油站、4S店、政府大院等出入口场景的车辆抓拍和识别。\nl&nbsp; 高清晰:200万像素高清摄像机,最大分辨率可达1920*1200,帧率高达25fps;\nl&nbsp; 低照度效果:1/2.7&rdquo;逐行扫描CMOS,成像效果好,彩色0.004Lux,黑白0.002Lux低照度监控效果,夜间看的更清;\nl&nbsp; 双灯一体化:内置红外白光一体化灯珠,有效满足不同的场景需求\nl&nbsp; 集成度高:集摄像机、护罩、LED补光灯、镜头、电源适配器于一体,有效节省施工布线成本;\nl&nbsp; 调试方便:采用3.1-6mm电动变焦镜头,支持软件自动调焦,调试更加方便,场景适应性更广;\nl&nbsp; 接口丰富:丰富的控制接口,可直接控制道闸开/关,支持外接报警设备、LED显示屏、音频输入输出等;\nl&nbsp; 识别车牌种类多:能够识别民用车牌(除5小车辆),新能源车牌,警用车牌,2012式新军用车牌,2012式武警车牌等;\nl&nbsp; 智能识别算法:深度智能识别算法,支持250种车标,3000种子品牌,13种车型,11种车身颜色识别等车辆特征识别,识别率90%以上\nl&nbsp; 黑白名单控制:可选配TF卡,支持黑、白名单的导入及对比,可直接联动道闸开闸,支持脱机运行;\nl&nbsp; 多种触发模式:支持线圈触发、视频触发等多种触发模式;捕获率高,纯视频识别,纯视频抓拍时可捕获无车牌,捕获率99.5%以上\nl&nbsp; 防跟车模式:对于连续过车的场景,可实现跟车不落杆,有效解决拥堵问题;",
+    "unit": "个",
+    "wholesalePrice": 1825,
+    "keywords": [
+      "立柱底座-φ60mm(橘纹绿)",
+      "DS-TCG3A5-E | TCG2A5-E",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/60mm-d976747d19.jpg"
+  },
+  {
+    "id": "ds-tmg5b0-r-4-ac5cda8108",
+    "category": "barrier",
+    "model": "DS-TMG5B0-R(4米八角杆)(含雷达)",
+    "name": "快速道闸(4米)",
+    "specs": "直流变频功能:抬杆和落杆速度可以独立调节,可以实现高速抬杆,快速通行;全向道闸:不区分左右向,默认右向,场景适应性强行星齿轮:传动效率高,性能稳定快速开闸,最快可达0.6/0.9/1.5S(2/3/4米)支持遇阻反弹,开优先保护功能免学习、按键微调限位位置,调试简单事件日志记录、方便操作追踪支持红外,地感,雷达等多种防砸手动开闸功能:停掉情况下可使用辅助工具使道闸保持打开状态",
+    "unit": "台",
+    "wholesalePrice": 1850,
+    "keywords": [
+      "DS-TMG5B0-R(4米八角杆)(含雷达)",
+      "快速道闸(4米)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg5b0-r-4-ac5cda8108.jpg"
+  },
+  {
+    "id": "ds-tmg5b0-r-3-a3b0a24429",
+    "category": "barrier",
+    "model": "DS-TMG5B0-R(3米八角杆)(含雷达)",
+    "name": "快速道闸(3米)",
+    "specs": "直流变频功能:抬杆和落杆速度可以独立调节,可以实现高速抬杆,快速通行;全向道闸:不区分左右向,默认右向,场景适应性强行星齿轮:传动效率高,性能稳定快速开闸,最快可达0.6/0.9/1.5S(2/3/4米)支持遇阻反弹,开优先保护功能免学习、按键微调限位位置,调试简单事件日志记录、方便操作追踪支持红外,地感,雷达等多种防砸手动开闸功能:停掉情况下可使用辅助工具使道闸保持打开状态",
+    "unit": "台",
+    "wholesalePrice": 1875,
+    "keywords": [
+      "DS-TMG5B0-R(3米八角杆)(含雷达)",
+      "快速道闸(3米)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg5b0-r-3-a3b0a24429.jpg"
+  },
+  {
+    "id": "np-tmg023-50-9e8ebbf4d5",
+    "category": "barrier",
+    "model": "NP-TMG023(地感线圈)/50米",
+    "name": "车检器和地感线圈(50米)",
+    "specs": "",
+    "unit": "台",
+    "wholesalePrice": 1900,
+    "keywords": [
+      "NP-TMG023(地感线圈)/50米",
+      "车检器和地感线圈(50米)",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/np-tmg023-50-9e8ebbf4d5.jpg"
+  },
+  {
+    "id": "np-tmg022-669d45bc9f",
+    "category": "barrier",
+    "model": "NP-TMG022/车检器",
+    "name": "车检器和地感线圈(50米)",
+    "specs": "支持 2 个线圈输入可检测出二轮以上的机动车辆具有故障检测功能,能输出线圈工作状态具有防浪涌雷击保护功能,能有效保护车辆检测器快速、有效、准确检测车辆的到达和离开",
+    "unit": "台",
+    "wholesalePrice": 1925,
+    "keywords": [
+      "NP-TMG022/车检器",
+      "车检器和地感线圈(50米)",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/np-tmg022-669d45bc9f.jpg"
+  },
+  {
+    "id": "ds-tmc3a0-e1-4mm-cdf3cdc9d7",
+    "category": "barrier",
+    "model": "DS-TMC3A0-E1(4mm)",
+    "name": "DS-TMC3A0-E1",
+    "specs": "集成度高:集摄像机、护罩、LED补光灯、镜头、电源适配器,LED显示屏,语音播报于一体,有效节省施工布线成本;接口丰富:丰富的控制接口,可直接控制道闸开或关,支持外接报警设备、LED显示屏、音频输入输出等;识别车牌种类多:能够识别民用车牌(除5小车辆),新能源车牌,警用车牌,2012式武警车牌等;授权名单的导入及对比,可直接联动道闸开闸,支持脱机运行;多种触发模式:支持线圈触发、视频触发等多种触发模式;捕获率高,纯视频识别,纯视频抓拍时可捕获无车牌,捕获率99.5%以上;防跟车模式:对于连续过车的场景,可实现跟车不落杆,有效解决拥堵问题;",
+    "unit": "台",
+    "wholesalePrice": 1950,
+    "keywords": [
+      "DS-TMC3A0-E1(4mm)",
+      "DS-TMC3A0-E1",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmc3a0-e1-4mm-cdf3cdc9d7.jpg"
+  },
+  {
+    "id": "ds-tmg410-rb-3-a10bdd4e6f",
+    "category": "barrier",
+    "model": "DS-TMG410-RB(3米八角杆)",
+    "name": "TMG410直杆道闸",
+    "specs": "采用DC24V直流无刷电机和控制技术,变频控制、无级调速,运行更平稳;遇阻反弹:自带闸杆遇阻返回功能;支持地感、红外、压力电波等多种方式的防砸;延时关闸:自带延时自动关闸功能;高防护等级,满足设备IP54级别要求;软启软停、制动性好、功耗低、效率高、运转平滑、噪音低",
+    "unit": "台",
+    "wholesalePrice": 1975,
+    "keywords": [
+      "DS-TMG410-RB(3米八角杆)",
+      "TMG410直杆道闸",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg410-rb-3-a10bdd4e6f.jpg"
+  },
+  {
+    "id": "ds-tmg410-lb-3-c7f4460260",
+    "category": "barrier",
+    "model": "DS-TMG410-LB(3米八角杆)",
+    "name": "TMG410直杆道闸",
+    "specs": "采用DC24V直流无刷电机和控制技术,变频控制、无级调速,运行更平稳;遇阻反弹:自带闸杆遇阻返回功能;支持地感、红外、压力电波等多种方式的防砸;延时关闸:自带延时自动关闸功能;高防护等级,满足设备IP54级别要求;软启软停、制动性好、功耗低、效率高、运转平滑、噪音低",
+    "unit": "台",
+    "wholesalePrice": 2000,
+    "keywords": [
+      "DS-TMG410-LB(3米八角杆)",
+      "TMG410直杆道闸",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg410-lb-3-c7f4460260.jpg"
+  },
+  {
+    "id": "ds-tmc3b7-ehr-lcd-2-2-8e46b5d6f9",
+    "category": "barrier",
+    "model": "DS-TMC3B7-EHR/LCD/2+2/雷达",
+    "name": "守蔚7系道闸抓拍显示一体机(曲臂)",
+    "specs": "高度集成:快速道闸、智能抓拍机、补光灯、LCD屏、防砸雷达、求助按钮、语音播报、语音对讲于一体集成行星齿轮道闸,传动效率高,性能稳定,快速抬杆慢速落杆,实现快速通行;支持300万像素高清摄像机支持LCD显示支持红外/白光二合一补光,有效解决光污染,满足不同场景需求相机支持IP67防水,支持电动变焦镜头,便于调试支持识别的号牌类型包括大(小)型汽车、使领馆汽车、警用汽车、教练汽车、新能源汽车等支持车型识别,车标识别,车身颜色识别,子品牌检测支持授权名单的导入及对比,可直接联动道闸开闸,支持脱机运行;支持智能化视频检测抓拍,实现机动车精准抓拍识别支持跟车不落杆,实现快速通行机箱表面采用抗紫外线静电喷塑工艺,不起皮,不褪色,防尘防水等级符合室外设备IP54级别要求;一体化结构设计,布线简单,调试方便。",
+    "unit": "台",
+    "wholesalePrice": 1800,
+    "keywords": [
+      "DS-TMC3B7-EHR/LCD/2+2/雷达",
+      "守蔚7系道闸抓拍显示一体机(曲臂)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmc3b7-ehr-lcd-2-2-8e46b5d6f9.jpg"
+  },
+  {
+    "id": "ds-tmc3b7-ehl-lcd-1-5-1-5-68a73d835d",
+    "category": "barrier",
+    "model": "DS-TMC3B7-EHL/LCD/1.5+1.5/雷达",
+    "name": "守蔚7系道闸抓拍显示一体机(曲臂)",
+    "specs": "高度集成:快速道闸、智能抓拍机、补光灯、LCD屏、防砸雷达、求助按钮、语音播报、语音对讲于一体集成行星齿轮道闸,传动效率高,性能稳定,快速抬杆慢速落杆,实现快速通行;支持300万像素高清摄像机支持LCD显示支持红外/白光二合一补光,有效解决光污染,满足不同场景需求相机支持IP67防水,支持电动变焦镜头,便于调试支持识别的号牌类型包括大(小)型汽车、使领馆汽车、警用汽车、教练汽车、新能源汽车等支持车型识别,车标识别,车身颜色识别,子品牌检测支持授权名单的导入及对比,可直接联动道闸开闸,支持脱机运行;支持智能化视频检测抓拍,实现机动车精准抓拍识别支持跟车不落杆,实现快速通行机箱表面采用抗紫外线静电喷塑工艺,不起皮,不褪色,防尘防水等级符合室外设备IP54级别要求;一体化结构设计,布线简单,调试方便。",
+    "unit": "台",
+    "wholesalePrice": 1825,
+    "keywords": [
+      "DS-TMC3B7-EHL/LCD/1.5+1.5/雷达",
+      "守蔚7系道闸抓拍显示一体机(曲臂)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmc3b7-ehl-lcd-1-5-1-5-68a73d835d.jpg"
+  },
+  {
+    "id": "ds-tpe608-s-ps-8405eb261e",
+    "category": "barrier",
+    "model": "DS-TPE608-S(PS)",
+    "name": "出入口控制终端(主机款)(有系统)",
+    "specs": "双网卡,支持网络容错以及双网络IP设定、双网隔离等应用内网多个RJ45网口具备交换机功能,可接入多路网络设备标配128G SSD,应对恶略运行环境,适应性更强支持大容量图片存储,可选配一块3.5寸机械硬盘3.5mm标准音频孔设计,便于接入标准接口音频设备HDMI/VGA显示器输出支持,较好的兼容外部显示设备接入发热量小,优良散热设计,可在-10°C~+50°C温度下稳定运行",
+    "unit": "台",
+    "wholesalePrice": 1850,
+    "keywords": [
+      "DS-TPE608-S(PS)",
+      "出入口控制终端(主机款)(有系统)",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tpe608-s-ps-8405eb261e.jpg"
+  },
+  {
+    "id": "ds-tmg4a5-se-4-5-6d6d7be271",
+    "category": "barrier",
+    "model": "DS-TMG4A5-SE(4.5米)(橘纹绿)",
+    "name": "空降闸(橘纹绿-经济款)",
+    "specs": "方向可调:杆子方向可以调节,主机不区分左右,场景适用性强遇阻反弹:标配压力波,可实现快速反应,遇障碍物即可快速反弹编码器限位:限位精准,可在任意需要位置停机 防砸接口:支持地感防砸数码管故障显示:在遇故障时会显示错误代码问题定位快捷多种控制方式:具备开优先功能,支持开关量,遥控器等多种控制功能 应急开闸功能:停电时可用标配的手摇柄手动起、落杆表面处理工艺:电泳+喷塑双重表面处理工艺,防锈、防褪色抗风等级更高:标配防风座,抗风等级更强对应杆件单独物料:366003618 DS-TMG0A4-4(4.07米)(SE橘文绿)",
+    "unit": "台",
+    "wholesalePrice": 1875,
+    "keywords": [
+      "DS-TMG4A5-SE(4.5米)(橘纹绿)",
+      "空降闸(橘纹绿-经济款)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg4a5-se-4-5-6d6d7be271.jpg"
+  },
+  {
+    "id": "ds-tmc3a3-es-led-3106-daf11ff1b2",
+    "category": "barrier",
+    "model": "DS-TMC3A3-ES(LED)/3106(香槟金)",
+    "name": "TMC3A3-ES(LED)",
+    "specs": "高清晰:300万像素高清摄像机,最大分辨率可达2304 × 1296,帧率高达25 fps;集成度高:集摄像机、显示屏(LED/LCD/无屏可选)、补光灯、镜头、喇叭功放于一体,有效节省施工布线成本;显示屏: 支持LCD/LED或者无屏款;内置高亮LED灯,白光/红外二合一,智能环保补光技术,满足不同场景需求;支持电动变焦镜头,便于调试; 支持镜头角度上下左右调节,上下调节水平夹角范围:7°~23°,左右调节角度为单边6°;识别车牌种类多:支持识别符合GA 36《中华人民共和国机动车号牌》标准的车牌类型;支持中国香港,中国澳门和中国大陆车牌牌识;支持车型识别,车标识别,车身颜色识别,子品牌检测;授权名单控制:支持授权名单的导入及对比,可直接联动道闸开闸,支持脱机运行;支持智能化视频检测抓拍,实现机动车精准抓拍识别,准确率99.9%以上;支持跟车不落杆,实现快速通行;机箱表面采用抗紫外线静电喷塑工艺,不起皮,不褪色,防尘防水等级符合室外设备IP54级别要求;一体化结构设计,布线简单,调试方便;支持玻璃加热功能;",
+    "unit": "台",
+    "wholesalePrice": 1900,
+    "keywords": [
+      "DS-TMC3A3-ES(LED)/3106(香槟金)",
+      "TMC3A3-ES(LED)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmc3a3-es-led-3106-daf11ff1b2.jpg"
+  },
+  {
+    "id": "ds-tpe3a0-f4-128g-89a9bc4452",
+    "category": "barrier",
+    "model": "DS-TPE3A0-F4(128G)",
+    "name": "F4系列停车终端",
+    "specs": "【4车道】【5机级联】【支持互联网远程访问】【支持智慧停车云平台】【含出入口管理功能】【支持ETC授权】【宽温】稳定性高:嵌入式ARM系统,底层UBOOT、内核、系统自有可控,7*24h稳定运行,BS/CS双架构适应性强:全封闭结构,无风扇散热设计,能在-30~70°的工作温度下正常使用视频录像:支持录像存储,支持录像计划,保存进出车完整数据链,节省录像服务器多网口设计:内网8个网口,外网2个千兆网口,支持大量网络设备接入,节省交换机成本安全性高:防网络病毒,防U盘病毒。安全的人机接口,防丢失数据,防串改数据移动化配置:支持手机扫二维码,WIFI连接设备并调试设备,简单方便远程访问:支持互联网远程访问设备,远程处理异常,远程下载日志,远程升级设备本地显示控制:支持VGA/HDMI接显示器,标准鼠标键盘输入控制,即插即用,方便快捷手机扫码配置:支持现场手机扫码配置设备,调试轻便异常处理:网络异常切换4G(选配);终端1对1热备份(选配),数据支持RAID1备份(选配)灵活对接:标准协议,支持云协议,可无固定IP跨公网对接;支持对接第三方本地平台、云平台,对外扩展性强支持运维云平台:故障预警,数据分析,远程处置,远程排障。选配:可下单备注,选配不同容量的硬盘存储。可下单备注,选配增加4G模块。",
+    "unit": "台",
+    "wholesalePrice": 1925,
+    "keywords": [
+      "DS-TPE3A0-F4(128G)",
+      "F4系列停车终端",
+      "barrier"
+    ],
+    "tags": [
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tpe3a0-f4-128g-89a9bc4452.jpg"
+  },
+  {
+    "id": "ds-tmg4ag-sr-3-2-0c9d06de3f",
+    "category": "barrier",
+    "model": "DS-TMG4AG-SR(3.2米)(电动)",
+    "name": "广告道闸(电动版)",
+    "specs": "采用正弦机构设计,选用免维护轴承,保证机件磨损小;数码管显示,内容丰富;接线简单,无需布线及配线;无线摇控功能(采用433MHZ遥控器);叶片轴承电动传动翻转,关到位可控制翻转叶片(大风天气),提升抗风能力具备多种接口,您可接入红外线、地感及收费系统;编码器定位方式,定位精确,反应迅速,调试简便;栅栏转页可做广告画面,箱体门也可做广告画面配手摇柄,停电或故障时,实现手动开启/关闭闸杆;机器防撞能力强,车撞栏杆机器不会损坏;三个按键分别控制起杆、落杆和停止;定时器控制灯光启闭,无需人工干预灯光启闭栅栏杆下方带软胶条及压力波,具防砸功能;带灯光设计,广告画面效应不受时间和安装场合限制;延时自动关门,配合地感或红外等外接保护装置,实现无人值守;现场确定通道宽度的场景,可ZTA直接备注:总杆长X.X米【减少现场截杆,精度0.1米(一个叶片的宽度)】机箱壁厚1.5mm,配2根压条现场施工安装方便【安装图查看照片,对开场景可以左右移动机箱解决中间间隙问题】",
+    "unit": "台",
+    "wholesalePrice": 1950,
+    "keywords": [
+      "DS-TMG4AG-SR(3.2米)(电动)",
+      "广告道闸(电动版)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg4ag-sr-3-2-0c9d06de3f.jpg"
+  },
+  {
+    "id": "ds-tmg4ag-sl-3-2-5600b7feb3",
+    "category": "barrier",
+    "model": "DS-TMG4AG-SL(3.2米)(电动)",
+    "name": "广告道闸(电动版)",
+    "specs": "采用正弦机构设计,选用免维护轴承,保证机件磨损小;数码管显示,内容丰富;接线简单,无需布线及配线;无线摇控功能(采用433MHZ遥控器);叶片轴承电动传动翻转,关到位可控制翻转叶片(大风天气),提升抗风能力具备多种接口,您可接入红外线、地感及收费系统;编码器定位方式,定位精确,反应迅速,调试简便;栅栏转页可做广告画面,箱体门也可做广告画面配手摇柄,停电或故障时,实现手动开启/关闭闸杆;机器防撞能力强,车撞栏杆机器不会损坏;三个按键分别控制起杆、落杆和停止;定时器控制灯光启闭,无需人工干预灯光启闭栅栏杆下方带软胶条及压力波,具防砸功能;带灯光设计,广告画面效应不受时间和安装场合限制;延时自动关门,配合地感或红外等外接保护装置,实现无人值守;现场确定通道宽度的场景,可ZTA直接备注:总杆长X.X米【减少现场截杆,精度0.1米(一个叶片的宽度)】机箱壁厚1.5mm,配2根压条现场施工安装方便【安装图查看照片,对开场景可以左右移动机箱解决中间间隙问题】",
+    "unit": "台",
+    "wholesalePrice": 1975,
+    "keywords": [
+      "DS-TMG4AG-SL(3.2米)(电动)",
+      "广告道闸(电动版)",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg4ag-sl-3-2-5600b7feb3.jpg"
+  },
+  {
+    "id": "ds-tmg323-sr-3-e0b57b7088",
+    "category": "barrier",
+    "model": "DS-TMG323-SR(3米栅栏)",
+    "name": "TMG323栅栏道闸-3米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式);控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米栅栏最快3.5秒;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;默认出货标配2个遥控器主杆壁厚1.1-1.2mm【带横向加强筋】,竖杆间隙300mm设计,减小横风阻力提升抗风力RS485接口:支持远程运维【道闸,相机,雷达485连接】 ,MODBUS协议【三方控制道闸,协议资料下载内】栅栏杆最外支撑脚(带缓冲30CM可调,安装须着地;海边,大西北等场景对地挖洞可提升抗风能力)机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护;",
+    "unit": "台",
+    "wholesalePrice": 2000,
+    "keywords": [
+      "DS-TMG323-SR(3米栅栏)",
+      "TMG323栅栏道闸-3米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg323-sr-3-e0b57b7088.jpg"
+  },
+  {
+    "id": "ds-tmg323-sl-3-5ca94135b0",
+    "category": "barrier",
+    "model": "DS-TMG323-SL(3米栅栏)",
+    "name": "TMG323栅栏道闸-3米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式);控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米栅栏最快3.5秒;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购超级电容组建)具备多种接口,可接入红外线、地感、雷达及收费系统;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;默认出货标配2个遥控器主杆壁厚1.1-1.2mm【带横向加强筋】,竖杆间隙300mm设计,减小横风阻力提升抗风力RS485接口:支持远程运维【道闸,相机,雷达485连接】 ,MODBUS协议【三方控制道闸,协议资料下载内】栅栏杆最外支撑脚(带缓冲30CM可调,安装须着地;海边,大西北等场景对地挖洞可提升抗风能力)机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护;",
+    "unit": "台",
+    "wholesalePrice": 1800,
+    "keywords": [
+      "DS-TMG323-SL(3米栅栏)",
+      "TMG323栅栏道闸-3米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg323-sl-3-5ca94135b0.jpg"
+  },
+  {
+    "id": "ds-tmg323-sr-4-1d41165ea5",
+    "category": "barrier",
+    "model": "DS-TMG323-SR(4米栅栏)",
+    "name": "TMG323栅栏道闸-4米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式);控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米栅栏最快3.5秒;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;默认出货标配2个遥控器主杆壁厚1.1-1.2mm【带横向加强筋】,竖杆间隙300mm设计,减小横风阻力提升抗风力RS485接口:支持远程运维【道闸,相机,雷达485连接】 ,MODBUS协议【三方控制道闸,协议资料下载内】栅栏杆最外支撑脚(带缓冲30CM可调,安装须着地;海边,大西北等场景对地挖洞可提升抗风能力)机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护;",
+    "unit": "台",
+    "wholesalePrice": 1825,
+    "keywords": [
+      "DS-TMG323-SR(4米栅栏)",
+      "TMG323栅栏道闸-4米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg323-sr-4-1d41165ea5.jpg"
+  },
+  {
+    "id": "ds-tmg323-sr-5-19a566e33f",
+    "category": "barrier",
+    "model": "DS-TMG323-SR(5米栅栏)",
+    "name": "TMG323栅栏道闸-5米",
+    "specs": "电机上装有手轮装置,停电时,实现手动起落杆;遥控器(5键):开、关、停、锁闸(车队模式)、解锁(解除车队模式);控制板三个按键分别控制起杆、落杆和学习,操作简单;显示异常状态功能:数码管可显示异常状态(断电保存);无触点监测:控制更精准、运行更平稳,3米栅栏最快3.5秒;采用直流无刷电机控制:电机效率高,不怕堵转,运行寿命长(500W次);支持断电抬杆功能(需采购307500714\tDS-TMG060-32(断电抬杆模块))具备多种接口,可接入红外线、地感、雷达及收费系统;施工安装方便,机身按1.5mm壁厚设计,带2根压条,膨胀螺丝机箱上预留雷达孔位;无线摇控功能(采用430.5MHZ遥控器);环境适应性强,支持低温-30°C安全使用;默认出货标配2个遥控器主杆壁厚1.1-1.2mm【带横向加强筋】,竖杆间隙300mm设计,减小横风阻力提升抗风力RS485接口:支持远程运维【道闸,相机,雷达485连接】 ,MODBUS协议【三方控制道闸,协议资料下载内】栅栏杆最外支撑脚(带缓冲30CM可调,安装须着地;海边,大西北等场景对地挖洞可提升抗风能力)机箱材质:镀锌钢板,1.5mm壁厚;符合SECC内部弹簧采用拉开电涌工艺(不易生锈,使用寿命长,抗腐蚀能力强)拆换机芯连杆,可以支持换向,方便现场维护;",
+    "unit": "台",
+    "wholesalePrice": 1850,
+    "keywords": [
+      "DS-TMG323-SR(5米栅栏)",
+      "TMG323栅栏道闸-5米",
+      "barrier"
+    ],
+    "tags": [
+      "barrier-gate",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-tmg323-sr-5-19a566e33f.jpg"
+  },
+  {
+    "id": "ds-2xe3025fwd-cx-2-8mm-023764801d",
+    "category": "cctv",
+    "model": "DS-2XE3025FWD-CX(2.8mm)",
+    "name": "200万铝合金双光补光防爆筒机",
+    "specs": "防爆标志:Ex db IIC T6 Gb/Ex tb IIIC T80°C Db防护等级:IP66/68(2m2h)最高分辨率可达1920 × 1080 @25 fps支持低码率、低延时、ROI感兴趣区域增强编码、SVC自适应编码技术,支持smart265编码高效双色补光灯,使用寿命长,照射距离可达60 mICR红外滤片式自动切换,实现真正的日夜监控支持AC100-240V和PoE供电功能支持3D数字降噪,支持120 dB超宽动态支持走廊模式,背光补偿,自动电子快门功能,适应不同监控环境支持GB28181接入支持Email、FTP、NTP服务器测试外壳材质:铝合金",
+    "unit": "台",
+    "wholesalePrice": 225,
+    "keywords": [
+      "DS-2XE3025FWD-CX(2.8mm)",
+      "200万铝合金双光补光防爆筒机",
+      "cctv"
+    ],
+    "tags": [
+      "cctv-camera",
+      "课程演示数据"
+    ],
+    "image": "/catalog-images/ds-2xe3025fwd-cx-2-8mm-023764801d.jpg"
+  }
+]

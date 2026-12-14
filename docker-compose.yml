@@ -1,0 +1,68 @@
+name: hkws-coursework-clean
+
+services:
+  backend:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: "3001"
+      ATTACHMENT_TMP_DIR: /app/attachments
+      NODE_OPTIONS: --max-old-space-size=1024
+    # 安全铁律：仅在 Docker 内部私有网络暴露 3001，严禁使用 ports 映射到宿主机公网
+    expose:
+      - "3001"
+    volumes:
+      # 挂载白标配置与权威底价目录（修改 tenant.json / catalog.json 无需重新打包镜像）
+      - ./server/data:/app/data:ro
+      - quote_storage:/app/quote-storage
+      - attachment_tmp:/app/attachments
+    networks:
+      - coursework_internal
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3001/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "${APP_BIND_ADDRESS:-0.0.0.0}:${APP_PORT:-3000}:80"
+    volumes:
+      # 产品展台图只读挂载：本地同步真实产品图后无需重建前端镜像
+      - ./public/catalog-images:/var/www/hkws-coursework-clean/dist/catalog-images:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - coursework_internal
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+networks:
+  coursework_internal:
+    driver: bridge
+
+volumes:
+  quote_storage:
+  attachment_tmp:

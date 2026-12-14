@@ -1,0 +1,39 @@
+{
+  "name": "horizon-quote-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "import:catalog": "tsx scripts/importCatalog.ts",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "start": "node --max-old-space-size=1024 dist/index.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "fast-xml-parser": "^5.12.1",
+    "helmet": "^8.0.0",
+    "multer": "^2.5.0",
+    "openai": "^7.71.0",
+    "saxes": "^6.0.0",
+    "sharp": "^0.35.6",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "yauzl": "^3.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.8",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^22.10.5",
+    "@types/yauzl": "^3.4.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.6.2"
+  }
+}

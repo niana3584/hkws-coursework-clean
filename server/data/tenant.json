@@ -1,0 +1,47 @@
+{
+  "companyName": "智眸课程演示版",
+  "shortBrandName": "智眸 · 课程演示",
+  "englishBadge": "HORIZON DEMO",
+  "headerSubtitle": "课程演示 · 智能配单工作台",
+  "canvasSubtitle": "演示工程报价画布",
+  "catalogDrawerTitle": "课程示例产品与服务",
+  "excelCustomerTitle": "课程示例报价单",
+  "excelCustomerSubtitle": "虚构情景与价格，仅供课程展示",
+  "excelInternalTitle": "演示成本与毛利核算表（虚构数据）",
+  "excelFilePrefix": "智眸课程演示",
+  "quoteNoPrefix": "DEMO-QT",
+  "defaultProjectName": "示例园区安防方案",
+  "defaultSalesName": "演示顾问",
+  "defaultSalesPhone": "",
+  "defaultValidDays": 5,
+  "standardTerms": "人物、项目、价格和规则均为虚构课程样例，不作为真实采购或商业报价依据。",
+  "servicePromiseLine": "课程交互原型：选型、核算与方案导出",
+  "marginRedlinePercent": 20,
+  "redlineApproverTitle": "演示负责人",
+  "scriptAdvantageHint": "说明方案差异，并明确所有金额为演示数据",
+  "welcomeMessage": "智眸课程演示版已就绪。请使用虚构项目体验配单与报价；所有底价均为演示数据。",
+  "quickCapsules": [
+    "为示例园区配置4路监控",
+    "比较示例入门与标准方案",
+    "为演示方案增加门禁",
+    "解释演示报价的组成"
+  ],
+  "initialPreloadItems": [
+    {
+      "productId": "ds-2205zj-feab827f22",
+      "quantity": 2
+    },
+    {
+      "productId": "ds-tmg03a-e-41cf4a1b4d",
+      "quantity": 1
+    },
+    {
+      "productId": "ds-tmc3a3-es-led-3106-f3982b8e3d",
+      "quantity": 1
+    },
+    {
+      "productId": "ds-tpe3a0-ce-128g-8bbe657969",
+      "quantity": 3
+    }
+  ]
+}
